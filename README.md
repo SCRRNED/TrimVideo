@@ -10,7 +10,7 @@ Trim and cut video clips on your Android device. All processing stays on the dev
 
 ## Download
 
-- [Latest APK (v1.1.49)](https://github.com/SCRRNED/TrimVideo/releases/download/v1.1.49/TrimVideo-v19.apk)
+- [Latest APK (v1.1.50)](https://github.com/SCRRNED/TrimVideo/releases/download/v1.1.50/TrimVideo-v20.apk)
 - Also available on [Zapstore](https://zapstore.dev).
 
 ## Source
