@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="files_processed_count">
+        <item quantity="one">%1$d out of %2$d files processed.</item>
+        <item quantity="other">%1$d out of %2$d files processed.</item>
+    </plurals>
+    <plurals name="files_saved_and_skipped">
+        <item quantity="one">%1$d file saved, %2$d skipped</item>
+        <item quantity="other">%1$d files saved, %2$d skipped</item>
+    </plurals>
+    <plurals name="free_trial_with_duration">
+        <item quantity="one">%1$d-day free trial</item>
+        <item quantity="other">%1$d-day free trial</item>
+    </plurals>
+    <plurals name="rate_star">
+        <item quantity="one">%1$d-star rating</item>
+        <item quantity="other">%1$d-star rating</item>
+    </plurals>
+    <plurals name="subscription_free_trial">
+        <item quantity="one">First %1$d day free, then %2$s</item>
+        <item quantity="other">First %1$d days free, then %2$s</item>
+    </plurals>
+    <plurals name="x_completed">
+        <item quantity="one">%1$d completed</item>
+        <item quantity="other">%1$d completed</item>
+    </plurals>
+    <plurals name="x_work_in_progress">
+        <item quantity="one">%1$d in progress</item>
+        <item quantity="other">%1$d in progress</item>
+    </plurals>
+</resources>

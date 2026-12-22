@@ -1,0 +1,116 @@
+.class public final Lfb7;
+.super Lb3;
+.source "r8-map-id-38e3a12635cca16cb834c1155e177c3326f22b84f302dca5cf747bbf0fb9e7ef"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lfb7;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final A:Ljava/lang/String;
+
+.field public final B:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lap7;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lap7;-><init>(B)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lfb7;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lfb7;->A:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lfb7;->B:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 1
+    const/16 p2, 0x4f45
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lfl7;->Q0(Landroid/os/Parcel;I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    iget-object v1, p0, Lfb7;->A:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0, v1}, Lfl7;->H0(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v0, 0x2
+
+    .line 14
+    iget-object p0, p0, Lfb7;->B:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    invoke-static {p1, v0, p0}, Lfl7;->H0(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-static {p1, p2}, Lfl7;->U0(Landroid/os/Parcel;I)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method

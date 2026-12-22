@@ -1,0 +1,124 @@
+.class public final Ldi2;
+.super Lag4;
+.source "r8-map-id-38e3a12635cca16cb834c1155e177c3326f22b84f302dca5cf747bbf0fb9e7ef"
+
+
+# instance fields
+.field public B:B
+
+.field public final synthetic C:Lqz1;
+
+.field public final synthetic D:Lnr0;
+
+
+# direct methods
+.method public constructor <init>(Lnr0;Lnr0;Lqz1;)V
+    .locals 0
+
+    .line 1
+    iput-object p3, p0, Ldi2;->C:Lqz1;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Ldi2;->D:Lnr0;
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Lag4;-><init>(Lnr0;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final p(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    iget-byte v0, p0, Ldi2;->B:B
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x1
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    if-ne v0, v2, :cond_0
+
+    .line 8
+    .line 9
+    iput-byte v1, p0, Ldi2;->B:B
+
+    .line 10
+    .line 11
+    invoke-static {p1}, Lco3;->L(Ljava/lang/Object;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p1
+
+    .line 15
+    :cond_0
+    const-string p0, "This coroutine had already completed"
+
+    .line 16
+    .line 17
+    invoke-static {p0}, Lp01;->q(Ljava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 p0, 0x0
+
+    .line 21
+    return-object p0
+
+    .line 22
+    :cond_1
+    iput-byte v2, p0, Ldi2;->B:B
+
+    .line 23
+    .line 24
+    invoke-static {p1}, Lco3;->L(Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iget-object p1, p0, Ldi2;->C:Lqz1;
+
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {v1, p1}, Lzn5;->i(ILjava/lang/Object;)V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-object v0, p0, Ldi2;->D:Lnr0;
+
+    .line 36
+    .line 37
+    invoke-interface {p1, v0, p0}, Lqz1;->l(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p0
+
+    .line 41
+    return-object p0
+.end method

@@ -1,0 +1,124 @@
+.class public final Ll1;
+.super Lfy0;
+.source "r8-map-id-38e3a12635cca16cb834c1155e177c3326f22b84f302dca5cf747bbf0fb9e7ef"
+
+
+# static fields
+.field public static final o:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public static final p:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public static final q:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public static final r:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+.field public static final s:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const-class v0, Ljava/lang/Thread;
+
+    .line 2
+    .line 3
+    const-string v1, "a"
+
+    .line 4
+    .line 5
+    const-class v2, Lo1;
+
+    .line 6
+    .line 7
+    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, Ll1;->o:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 12
+    .line 13
+    const-string v0, "b"
+
+    .line 14
+    .line 15
+    invoke-static {v2, v2, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    sput-object v0, Ll1;->p:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 20
+    .line 21
+    const-string v0, "C"
+
+    .line 22
+    .line 23
+    const-class v1, Lp1;
+
+    .line 24
+    .line 25
+    invoke-static {v1, v2, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    sput-object v0, Ll1;->q:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 30
+    .line 31
+    const-class v0, Lt0;
+
+    .line 32
+    .line 33
+    const-string v2, "B"
+
+    .line 34
+    .line 35
+    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v0
+
+    .line 39
+    sput-object v0, Ll1;->r:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 40
+    .line 41
+    const-class v0, Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    const-string v2, "A"
+
+    .line 44
+    .line 45
+    invoke-static {v1, v0, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    sput-object v0, Ll1;->s:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    .line 50
+    .line 51
+    return-void
+.end method
