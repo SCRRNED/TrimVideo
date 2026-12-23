@@ -1141,12 +1141,19 @@
     .line 481
     .line 482
     .line 483
-    const v1, 0x7f100066
+    const/16 v1, 0x64
 
-    .line 484
-    .line 485
-    .line 486
-    invoke-static {v1, v12}, Llu0;->F(ILm02;)Ljava/lang/String;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    const v3, 0x7f100281
+
+    invoke-static {v3, v1, v12}, Llu0;->G(I[Ljava/lang/Object;Lm02;)Ljava/lang/String;
 
     .line 487
     .line 488

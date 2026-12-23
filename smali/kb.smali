@@ -2236,7 +2236,7 @@
 
     .line 59
     .line 60
-    invoke-static {v6}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v6}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 61
     .line 62
@@ -2262,7 +2262,7 @@
 
     .line 69
     .line 70
-    invoke-virtual {v6, v7, v1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {v6, v7, v1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 71
     .line 72
@@ -2377,7 +2377,7 @@
 
     .line 122
     .line 123
-    invoke-static {v1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 124
     .line 125
@@ -2403,7 +2403,7 @@
 
     .line 132
     .line 133
-    invoke-static {v1, v2}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 134
     .line 135
@@ -2775,7 +2775,7 @@
 
     .line 53
     .line 54
-    invoke-static {p1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {p1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 55
     .line 56
@@ -2802,7 +2802,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {p1, v4, v3}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {p1, v4, v3}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 65
     .line 66

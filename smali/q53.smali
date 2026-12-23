@@ -80,7 +80,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 22
     .line 23
@@ -99,7 +99,7 @@
 
     .line 28
     .line 29
-    invoke-static {v2, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -157,7 +157,7 @@
 
     .line 57
     .line 58
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 59
     .line 60
@@ -183,7 +183,7 @@
 
     .line 67
     .line 68
-    invoke-static {v0, v4}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v0, v4}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 69
     .line 70
@@ -258,7 +258,7 @@
 
     .line 104
     .line 105
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 106
     .line 107
@@ -277,7 +277,7 @@
 
     .line 112
     .line 113
-    invoke-static {v2, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 114
     .line 115

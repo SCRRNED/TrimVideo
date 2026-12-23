@@ -713,7 +713,7 @@
 
     .line 82
     .line 83
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 84
     .line 85
@@ -732,7 +732,7 @@
 
     .line 90
     .line 91
-    invoke-virtual {v1, v0, p1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {v1, v0, p1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 92
     .line 93

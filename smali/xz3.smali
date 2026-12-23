@@ -1182,7 +1182,7 @@
     iput-object v0, p0, Lxz3;->F:Landroid/view/Surface;
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
-    .catch Lcom/google/android/gms/internal/ads/zzdx; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzdx; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/Error; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_3
 
@@ -1248,7 +1248,7 @@
     throw v3
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_2
-    .catch Lcom/google/android/gms/internal/ads/zzdx; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzdx; {:try_start_4 .. :try_end_4} :catch_1
     .catch Ljava/lang/Error; {:try_start_4 .. :try_end_4} :catch_0
     .catchall {:try_start_4 .. :try_end_4} :catchall_3
 

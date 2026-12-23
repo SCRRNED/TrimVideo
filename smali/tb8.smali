@@ -170,7 +170,7 @@
 
     .line 65
     .line 66
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzfi;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzfi;
 
     .line 67
     .line 68
@@ -179,7 +179,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-direct {v0, v5, v1}, Lcom/google/android/gms/internal/ads/zzfi;-><init>(II)V
+    invoke-direct {v0, v5, v1}, Lcom/google/android/gms/internal/xxs/zzfi;-><init>(II)V
 
     .line 72
     .line 73
@@ -192,7 +192,7 @@
 
     .line 77
     .line 78
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/ads/zzjr;->a(Ljava/lang/RuntimeException;I)Lcom/google/android/gms/internal/ads/zzjr;
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/xxs/zzjr;->a(Ljava/lang/RuntimeException;I)Lcom/google/android/gms/internal/xxs/zzjr;
 
     .line 79
     .line 80
@@ -200,7 +200,7 @@
     move-result-object v0
 
     .line 82
-    invoke-virtual {p0, v0}, Lkr9;->W(Lcom/google/android/gms/internal/ads/zzjr;)V
+    invoke-virtual {p0, v0}, Lkr9;->W(Lcom/google/android/gms/internal/xxs/zzjr;)V
 
     .line 83
     .line 84

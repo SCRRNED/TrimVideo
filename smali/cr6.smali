@@ -2516,7 +2516,7 @@
 
     .line 1280
     :cond_5
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzaxc;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzaxc;
 
     .line 1281
     .line 1282
@@ -2682,7 +2682,7 @@
 
     .line 1362
     :cond_8
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzaxc;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzaxc;
 
     .line 1363
     .line 1364

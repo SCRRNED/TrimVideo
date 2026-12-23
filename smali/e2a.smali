@@ -532,11 +532,11 @@
     .line 101
     .line 102
     :cond_4
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzrc;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzrc;
 
     .line 103
     .line 104
-    invoke-direct {p0, p2, v3}, Lcom/google/android/gms/internal/ads/zzrc;-><init>(IZ)V
+    invoke-direct {p0, p2, v3}, Lcom/google/android/gms/internal/xxs/zzrc;-><init>(IZ)V
 
     .line 105
     .line 106

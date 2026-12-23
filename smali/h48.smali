@@ -852,11 +852,11 @@
 
     .line 124
     .line 125
-    check-cast v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 126
     .line 127
-    iget-object v1, v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v1, v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 128
     .line 129

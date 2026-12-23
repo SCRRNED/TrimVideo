@@ -20,7 +20,7 @@
 
 .field public p:[[J
 
-.field public q:Lcom/google/android/gms/internal/ads/zzyi;
+.field public q:Lcom/google/android/gms/internal/xxs/zzyi;
 
 
 # direct methods
@@ -772,7 +772,7 @@
 
     .line 12
     .line 13
-    iput-object v1, p0, Lk5a;->q:Lcom/google/android/gms/internal/ads/zzyi;
+    iput-object v1, p0, Lk5a;->q:Lcom/google/android/gms/internal/xxs/zzyi;
 
     .line 14
     .line 15
@@ -801,7 +801,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lk5a;->q:Lcom/google/android/gms/internal/ads/zzyi;
+    iget-object v0, p0, Lk5a;->q:Lcom/google/android/gms/internal/xxs/zzyi;
 
     .line 2
     .line 3
@@ -829,7 +829,7 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Lk5a;->q:Lcom/google/android/gms/internal/ads/zzyi;
+    iget-object v0, p0, Lk5a;->q:Lcom/google/android/gms/internal/xxs/zzyi;
 
     .line 4
     .line 5
@@ -884,7 +884,7 @@
 
     .line 27
     .line 28
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzyi;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzyi;
 
     .line 29
     .line 30
@@ -893,7 +893,7 @@
     .line 31
     .line 32
     .line 33
-    iput-object p1, p0, Lk5a;->q:Lcom/google/android/gms/internal/ads/zzyi;
+    iput-object p1, p0, Lk5a;->q:Lcom/google/android/gms/internal/xxs/zzyi;
 
     .line 34
     .line 35

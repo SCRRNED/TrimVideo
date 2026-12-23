@@ -531,11 +531,11 @@
     move-exception p0
 
     .line 101
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzigf;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzigf;
 
     .line 102
     .line 103
-    invoke-direct {p1, p0}, Lcom/google/android/gms/internal/ads/zzigf;-><init>(Ljava/lang/IndexOutOfBoundsException;)V
+    invoke-direct {p1, p0}, Lcom/google/android/gms/internal/xxs/zzigf;-><init>(Ljava/lang/IndexOutOfBoundsException;)V
 
     .line 104
     .line 105

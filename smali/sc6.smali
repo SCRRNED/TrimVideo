@@ -788,7 +788,7 @@
 
     .line 6
     .line 7
-    const-class v2, Lcom/google/ads/mediation/admob/AdMobAdapter;
+    const-class v2, Lcom/google/xxs/mediation/admob/AdMobAdapter;
 
     .line 8
     .line 9

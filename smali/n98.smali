@@ -10,7 +10,7 @@
 # instance fields
 .field public final a:Ljava/util/concurrent/ExecutorService;
 
-.field public final b:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+.field public final b:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
 .field public final c:Ljava/util/ArrayList;
 
@@ -95,16 +95,16 @@
 
     .line 35
     .line 36
-    new-instance v1, Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    new-instance v1, Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 37
     .line 38
-    invoke-direct {v1, p0}, Lcom/google/android/gms/measurement/api/AppMeasurementSdk;-><init>(Ln98;)V
+    invoke-direct {v1, p0}, Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;-><init>(Ln98;)V
 
     .line 39
     .line 40
     .line 41
-    iput-object v1, p0, Ln98;->b:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    iput-object v1, p0, Ln98;->b:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 42
     .line 43

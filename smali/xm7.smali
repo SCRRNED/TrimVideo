@@ -1713,11 +1713,11 @@
 
     .line 32
     :cond_1
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzco;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzco;
 
     .line 33
     .line 34
-    invoke-direct {p0, v0, p1}, Lcom/google/android/gms/internal/ads/zzco;-><init>(Ljava/lang/String;Lsh7;)V
+    invoke-direct {p0, v0, p1}, Lcom/google/android/gms/internal/xxs/zzco;-><init>(Ljava/lang/String;Lsh7;)V
 
     .line 35
     .line 36
@@ -1779,11 +1779,11 @@
 
     .line 62
     :cond_3
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzco;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzco;
 
     .line 63
     .line 64
-    invoke-direct {p0, v0, p1}, Lcom/google/android/gms/internal/ads/zzco;-><init>(Ljava/lang/String;Lsh7;)V
+    invoke-direct {p0, v0, p1}, Lcom/google/android/gms/internal/xxs/zzco;-><init>(Ljava/lang/String;Lsh7;)V
 
     .line 65
     .line 66

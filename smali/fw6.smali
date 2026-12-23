@@ -3150,11 +3150,11 @@
 
     .line 15
     .line 16
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzeic;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzeic;
 
     .line 17
     .line 18
-    invoke-direct {p0, v3}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {p0, v3}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 19
     .line 20

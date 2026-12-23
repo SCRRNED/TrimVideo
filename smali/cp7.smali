@@ -8,7 +8,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/ads/mediation/AbstractAdViewAdapter;Lg83;)V
+.method public constructor <init>(Lcom/google/xxs/mediation/AbstractAdViewAdapter;Lg83;)V
     .locals 0
 
     .line 1

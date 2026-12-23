@@ -513,7 +513,7 @@
 
     .line 23
     .line 24
-    const-class v2, Lcom/google/ads/mediation/admob/AdMobAdapter;
+    const-class v2, Lcom/google/xxs/mediation/admob/AdMobAdapter;
 
     .line 25
     .line 26

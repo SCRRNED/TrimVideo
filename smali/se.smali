@@ -481,24 +481,6 @@
 
     .line 214
     :cond_9
-    check-cast v2, Ljava/util/List;
-
-    .line 215
-    .line 216
-    new-instance v0, Lj36;
-
-    .line 217
-    .line 218
-    invoke-direct {v0, v2}, Lj36;-><init>(Ljava/util/List;)V
-
-    .line 219
-    .line 220
-    .line 221
-    invoke-virtual {v5, v0}, Lml3;->a(Ljava/lang/Object;)V
-
-    .line 222
-    .line 223
-    .line 224
     goto/16 :goto_8
 
     .line 225

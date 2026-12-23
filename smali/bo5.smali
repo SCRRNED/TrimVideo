@@ -4,15 +4,15 @@
 
 
 # static fields
-.field public static S:Ljava/lang/Class; = null
+.field public static S:Ljava/lang/Class;
 
-.field public static T:Ljava/lang/reflect/Constructor; = null
+.field public static T:Ljava/lang/reflect/Constructor;
 
-.field public static U:Ljava/lang/reflect/Method; = null
+.field public static U:Ljava/lang/reflect/Method;
 
-.field public static V:Ljava/lang/reflect/Method; = null
+.field public static V:Ljava/lang/reflect/Method;
 
-.field public static W:Z = false
+.field public static W:Z
 
 
 # direct methods

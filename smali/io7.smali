@@ -85,14 +85,14 @@
 
     .line 24
     :pswitch_0
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzefo;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 25
     .line 26
     const/4 v1, 0x3
 
     .line 27
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 28
     .line 29

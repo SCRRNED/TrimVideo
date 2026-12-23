@@ -98,7 +98,7 @@
     :try_start_0
     const-string v4, "com.google.android.gms.ads.rewarded.ChimeraRewardedAdCreatorImpl"
     :try_end_0
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_1
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 14
@@ -253,7 +253,7 @@
     move-exception p0
 
     .line 79
-    new-instance v0, Lcom/google/android/gms/ads/internal/util/client/zzr;
+    new-instance v0, Lcom/google/android/gms/xds/internal/util/client/zzr;
 
     .line 80
     .line 81
@@ -264,7 +264,7 @@
     .line 84
     throw v0
     :try_end_2
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_2 .. :try_end_2} :catch_1
     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 85

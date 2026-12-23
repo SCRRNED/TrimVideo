@@ -1697,13 +1697,7 @@
     .line 747
     check-cast v15, Let3;
 
-    .line 748
-    .line 749
-    move-object/from16 v24, v14
-
-    .line 750
-    .line 751
-    check-cast v24, Lpp4;
+    const/16 v24, 0x0
 
     .line 752
     .line 753
@@ -2898,7 +2892,7 @@
 
     .line 1341
     :cond_1f
-    const/16 v25, 0x0
+    const/16 v25, 0x1
 
     .line 1342
     .line 1343

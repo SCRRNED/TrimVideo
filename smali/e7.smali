@@ -569,11 +569,11 @@
 
     .line 6
     .line 7
-    check-cast v0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;
+    check-cast v0, Lcom/google/firebase/xrashlytics/CrashlyticsRegistrar;
 
     .line 8
     .line 9
-    sget v2, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->d:I
+    sget v2, Lcom/google/firebase/xrashlytics/CrashlyticsRegistrar;->d:I
 
     .line 10
     .line 11
@@ -656,7 +656,7 @@
     move-result-object v8
 
     .line 50
-    iget-object v9, v0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->a:Lp94;
+    iget-object v9, v0, Lcom/google/firebase/xrashlytics/CrashlyticsRegistrar;->a:Lp94;
 
     .line 51
     .line 52
@@ -672,7 +672,7 @@
 
     .line 57
     .line 58
-    iget-object v10, v0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->b:Lp94;
+    iget-object v10, v0, Lcom/google/firebase/xrashlytics/CrashlyticsRegistrar;->b:Lp94;
 
     .line 59
     .line 60
@@ -688,7 +688,7 @@
 
     .line 65
     .line 66
-    iget-object v0, v0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->c:Lp94;
+    iget-object v0, v0, Lcom/google/firebase/xrashlytics/CrashlyticsRegistrar;->c:Lp94;
 
     .line 67
     .line 68
@@ -4974,7 +4974,7 @@
     :try_end_0
     .catch Ljava/net/ConnectException; {:try_start_0 .. :try_end_0} :catch_3
     .catch Ljava/net/UnknownHostException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Lcom/google/firebase/encoders/EncodingException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/firebase/xncoders/EncodingException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 127
@@ -5104,7 +5104,7 @@
     :try_end_4
     .catch Ljava/net/ConnectException; {:try_start_4 .. :try_end_4} :catch_3
     .catch Ljava/net/UnknownHostException; {:try_start_4 .. :try_end_4} :catch_2
-    .catch Lcom/google/firebase/encoders/EncodingException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Lcom/google/firebase/xncoders/EncodingException; {:try_start_4 .. :try_end_4} :catch_1
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
     .line 188
@@ -5768,7 +5768,7 @@
     :try_end_e
     .catch Ljava/net/ConnectException; {:try_start_e .. :try_end_e} :catch_3
     .catch Ljava/net/UnknownHostException; {:try_start_e .. :try_end_e} :catch_2
-    .catch Lcom/google/firebase/encoders/EncodingException; {:try_start_e .. :try_end_e} :catch_1
+    .catch Lcom/google/firebase/xncoders/EncodingException; {:try_start_e .. :try_end_e} :catch_1
     .catch Ljava/io/IOException; {:try_start_e .. :try_end_e} :catch_0
 
     .line 467

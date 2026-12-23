@@ -852,7 +852,7 @@
     move-result-object p0
 
     .line 312
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzdx;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzdx;
 
     .line 313
     .line 314
@@ -864,7 +864,7 @@
     move-result-object v0
 
     .line 318
-    invoke-direct {p1, p0, v0}, Lcom/google/android/gms/internal/ads/zzdx;-><init>(Ljava/lang/String;Ldx8;)V
+    invoke-direct {p1, p0, v0}, Lcom/google/android/gms/internal/xxs/zzdx;-><init>(Ljava/lang/String;Ldx8;)V
 
     .line 319
     .line 320

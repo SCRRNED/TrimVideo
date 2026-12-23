@@ -304,7 +304,7 @@
 
     .line 51
     :cond_1
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzhbu;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzhbu;
 
     .line 52
     .line 53

@@ -4455,7 +4455,7 @@
     .line 2050
     move-result-object v2
     :try_end_18
-    .catch Lcom/google/android/gms/internal/ads/zzbbp; {:try_start_18 .. :try_end_18} :catch_f
+    .catch Lcom/google/android/gms/internal/xxs/zzbbp; {:try_start_18 .. :try_end_18} :catch_f
 
     .line 2051
     goto :goto_2b

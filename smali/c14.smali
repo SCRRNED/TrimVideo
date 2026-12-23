@@ -128,7 +128,7 @@
 
     .line 61
     .line 62
-    invoke-static {p1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {p1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 63
     .line 64
@@ -167,7 +167,7 @@
     .line 76
     .line 77
     :goto_1
-    invoke-virtual {p1, p2, p0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {p1, p2, p0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 78
     .line 79

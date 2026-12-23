@@ -286,11 +286,11 @@
 
     .line 34
     .line 35
-    check-cast p0, Lcom/google/android/gms/internal/ads/zzdoy;
+    check-cast p0, Lcom/google/android/gms/internal/xxs/zzdoy;
 
     .line 36
     .line 37
-    invoke-interface {p1, p0}, Lxq7;->P(Lcom/google/android/gms/internal/ads/zzdoy;)V
+    invoke-interface {p1, p0}, Lxq7;->P(Lcom/google/android/gms/internal/xxs/zzdoy;)V
 
     .line 38
     .line 39

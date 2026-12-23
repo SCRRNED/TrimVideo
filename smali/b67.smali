@@ -59,7 +59,7 @@
 
     .line 10
     .line 11
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzbvb;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzbvb;
 
     .line 12
     .line 13

@@ -3147,7 +3147,7 @@
     .line 1140
     .line 1141
     .line 1142
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzdoy;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzdoy;
 
     .line 1143
     .line 1144
@@ -3160,7 +3160,7 @@
     .line 1147
     .line 1148
     .line 1149
-    invoke-virtual {v1, p0}, Lzq7;->P(Lcom/google/android/gms/internal/ads/zzdoy;)V
+    invoke-virtual {v1, p0}, Lzq7;->P(Lcom/google/android/gms/internal/xxs/zzdoy;)V
 
     .line 1150
     .line 1151

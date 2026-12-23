@@ -249,11 +249,11 @@
 
     .line 59
     :cond_2
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzhx;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzhx;
 
     .line 60
     .line 61
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzhx;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzhx;-><init>()V
 
     .line 62
     .line 63

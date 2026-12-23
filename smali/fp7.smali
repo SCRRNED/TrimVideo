@@ -6177,6 +6177,8 @@
     .line 182
     move-result-object v2
 
+    :cond_timer_keep
+
     .line 183
     sget-object v3, Ld23;->a:Lef1;
 

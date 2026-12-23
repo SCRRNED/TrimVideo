@@ -3639,6 +3639,34 @@
     .line 571
     move-result v2
 
+    iget-object v4, p0, Lv;->H:Ljava/lang/Object;
+
+    check-cast v4, Ln36;
+
+    iget-object v4, v4, Ln36;->a:Ljava/util/List;
+
+    invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_timer_keep_v
+
+    iget-object v4, p0, Lv;->H:Ljava/lang/Object;
+
+    check-cast v4, Ln36;
+
+    iget-object v4, v4, Ln36;->b:Ljava/util/List;
+
+    invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_timer_keep_v
+
+    const/4 v2, 0x0
+
+    :cond_timer_keep_v
+
     .line 572
     if-eqz v2, :cond_1f
 

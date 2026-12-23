@@ -2268,7 +2268,7 @@
 
     .line 1044
     .line 1045
-    invoke-static {v1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 1046
     .line 1047
@@ -2287,7 +2287,7 @@
 
     .line 1052
     .line 1053
-    invoke-static {v3, v1}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v3, v1}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 1054
     .line 1055
@@ -2329,7 +2329,7 @@
 
     .line 1072
     .line 1073
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 1074
     .line 1075
@@ -2348,7 +2348,7 @@
 
     .line 1080
     .line 1081
-    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 1082
     .line 1083
@@ -2381,7 +2381,7 @@
 
     .line 1096
     .line 1097
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 1098
     .line 1099
@@ -2400,7 +2400,7 @@
 
     .line 1104
     .line 1105
-    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 1106
     .line 1107

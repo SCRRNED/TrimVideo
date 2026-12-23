@@ -4,9 +4,9 @@
 
 
 # static fields
-.field public static b:Landroid/os/UserManager; = null
+.field public static b:Landroid/os/UserManager;
 
-.field public static volatile c:Z = false
+.field public static volatile c:Z
 
 .field public static final d:Lfk0;
 
@@ -9131,7 +9131,7 @@
     move-result-object p0
 
     .line 33
-    invoke-static {p0}, Lcom/google/android/gms/internal/ads/zzat;->b(Ljava/lang/String;)Lcom/google/android/gms/internal/ads/zzat;
+    invoke-static {p0}, Lcom/google/android/gms/internal/xxs/zzat;->b(Ljava/lang/String;)Lcom/google/android/gms/internal/xxs/zzat;
 
     .line 34
     .line 35

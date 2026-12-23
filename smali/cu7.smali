@@ -2042,7 +2042,7 @@
 
     .line 457
     :goto_c
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzhqp;
+    new-instance v2, Lcom/google/android/gms/internal/xxs/zzhqp;
 
     .line 458
     .line 459

@@ -539,7 +539,7 @@
 
     .line 99
     :cond_4
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzhbu;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzhbu;
 
     .line 100
     .line 101
@@ -1532,7 +1532,7 @@
     .line 35
     invoke-static {v1, v0, p1, v0, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzhbu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzhbu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 36
     .line 37

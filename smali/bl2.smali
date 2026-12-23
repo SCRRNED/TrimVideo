@@ -771,7 +771,7 @@
     move-exception p0
 
     .line 233
-    new-instance p1, Lcom/google/firebase/encoders/EncodingException;
+    new-instance p1, Lcom/google/firebase/xncoders/EncodingException;
 
     .line 234
     .line 235

@@ -694,7 +694,7 @@
     .line 30
     move-result v1
     :try_end_0
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 31
     iget-object p0, p0, Lkf7;->e:Landroid/content/Context;
@@ -751,7 +751,7 @@
     .line 54
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
     :try_end_1
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_1 .. :try_end_1} :catch_0
 
     .line 55
     .line 56

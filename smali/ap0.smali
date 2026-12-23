@@ -1262,7 +1262,7 @@
     :try_start_4
     invoke-virtual {v1, p0}, Lcl8;->o(Landroid/view/MotionEvent;)V
     :try_end_4
-    .catch Lcom/google/android/gms/internal/ads/zzgbq; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Lcom/google/android/gms/internal/xxs/zzgbq; {:try_start_4 .. :try_end_4} :catch_3
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     .line 448
@@ -2486,7 +2486,7 @@
 
     .line 1040
     .line 1041
-    check-cast v2, Lcom/google/android/gms/internal/ads/zzauj;
+    check-cast v2, Lcom/google/android/gms/internal/xxs/zzauj;
 
     .line 1042
     .line 1043
@@ -2524,7 +2524,7 @@
     .catchall {:try_start_a .. :try_end_a} :catchall_2
 
     .line 1057
-    invoke-interface {v4, v2}, Lkp6;->q(Lcom/google/android/gms/internal/ads/zzauj;)V
+    invoke-interface {v4, v2}, Lkp6;->q(Lcom/google/android/gms/internal/xxs/zzauj;)V
 
     .line 1058
     .line 1059

@@ -2189,48 +2189,6 @@
     <public type="dimen" name="tooltip_vertical_padding" id="0x7f060467" />
     <public type="dimen" name="tooltip_y_offset_non_touch" id="0x7f060468" />
     <public type="dimen" name="tooltip_y_offset_touch" id="0x7f060469" />
-    <public type="drawable" name="$avd_hide_password__0" id="0x7f070000" />
-    <public type="drawable" name="$avd_hide_password__1" id="0x7f070001" />
-    <public type="drawable" name="$avd_hide_password__2" id="0x7f070002" />
-    <public type="drawable" name="$avd_show_password__0" id="0x7f070003" />
-    <public type="drawable" name="$avd_show_password__1" id="0x7f070004" />
-    <public type="drawable" name="$avd_show_password__2" id="0x7f070005" />
-    <public type="drawable" name="$ic_launcher_foreground__0" id="0x7f070006" />
-    <public type="drawable" name="$ic_launcher_foreground__1" id="0x7f070007" />
-    <public type="drawable" name="$m3_avd_hide_password__0" id="0x7f070008" />
-    <public type="drawable" name="$m3_avd_hide_password__1" id="0x7f070009" />
-    <public type="drawable" name="$m3_avd_hide_password__2" id="0x7f07000a" />
-    <public type="drawable" name="$m3_avd_show_password__0" id="0x7f07000b" />
-    <public type="drawable" name="$m3_avd_show_password__1" id="0x7f07000c" />
-    <public type="drawable" name="$m3_avd_show_password__2" id="0x7f07000d" />
-    <public type="drawable" name="$mtrl_checkbox_button_checked_unchecked__0" id="0x7f07000e" />
-    <public type="drawable" name="$mtrl_checkbox_button_checked_unchecked__1" id="0x7f07000f" />
-    <public type="drawable" name="$mtrl_checkbox_button_checked_unchecked__2" id="0x7f070010" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_checked_indeterminate__0" id="0x7f070011" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_checked_unchecked__0" id="0x7f070012" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_checked_unchecked__1" id="0x7f070013" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_checked_unchecked__2" id="0x7f070014" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_indeterminate_checked__0" id="0x7f070015" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_indeterminate_unchecked__0" id="0x7f070016" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_indeterminate_unchecked__1" id="0x7f070017" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_indeterminate_unchecked__2" id="0x7f070018" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_checked__0" id="0x7f070019" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_checked__1" id="0x7f07001a" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_checked__2" id="0x7f07001b" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_indeterminate__0" id="0x7f07001c" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_indeterminate__1" id="0x7f07001d" />
-    <public type="drawable" name="$mtrl_checkbox_button_icon_unchecked_indeterminate__2" id="0x7f07001e" />
-    <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__0" id="0x7f07001f" />
-    <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__1" id="0x7f070020" />
-    <public type="drawable" name="$mtrl_checkbox_button_unchecked_checked__2" id="0x7f070021" />
-    <public type="drawable" name="$mtrl_switch_thumb_checked_pressed__0" id="0x7f070022" />
-    <public type="drawable" name="$mtrl_switch_thumb_checked_unchecked__0" id="0x7f070023" />
-    <public type="drawable" name="$mtrl_switch_thumb_checked_unchecked__1" id="0x7f070024" />
-    <public type="drawable" name="$mtrl_switch_thumb_pressed_checked__0" id="0x7f070025" />
-    <public type="drawable" name="$mtrl_switch_thumb_pressed_unchecked__0" id="0x7f070026" />
-    <public type="drawable" name="$mtrl_switch_thumb_unchecked_checked__0" id="0x7f070027" />
-    <public type="drawable" name="$mtrl_switch_thumb_unchecked_checked__1" id="0x7f070028" />
-    <public type="drawable" name="$mtrl_switch_thumb_unchecked_pressed__0" id="0x7f070029" />
     <public type="drawable" name="abc_action_bar_item_background_material" id="0x7f07002b" />
     <public type="drawable" name="abc_btn_borderless_material" id="0x7f07002c" />
     <public type="drawable" name="abc_btn_check_material" id="0x7f07002d" />
@@ -2283,8 +2241,6 @@
     <public type="drawable" name="advertisements_off_24" id="0x7f07007c" />
     <public type="drawable" name="arrow_back_24" id="0x7f07007d" />
     <public type="drawable" name="arrow_expand" id="0x7f07007e" />
-    <public type="drawable" name="avd_hide_password" id="0x7f07007f" />
-    <public type="drawable" name="avd_show_password" id="0x7f070080" />
     <public type="drawable" name="btn_checkbox_checked_mtrl" id="0x7f070081" />
     <public type="drawable" name="btn_checkbox_checked_to_unchecked_mtrl_animation" id="0x7f070082" />
     <public type="drawable" name="btn_checkbox_unchecked_mtrl" id="0x7f070083" />
@@ -2334,13 +2290,10 @@
     <public type="drawable" name="image_multiple_outline_24" id="0x7f0700da" />
     <public type="drawable" name="logo_play_prism_24dp" id="0x7f0700db" />
     <public type="drawable" name="m3_action_bar_item_background" id="0x7f0700dc" />
-    <public type="drawable" name="m3_avd_hide_password" id="0x7f0700dd" />
-    <public type="drawable" name="m3_avd_show_password" id="0x7f0700de" />
     <public type="drawable" name="m3_bottom_sheet_drag_handle" id="0x7f0700df" />
     <public type="drawable" name="m3_default_control_background" id="0x7f0700e1" />
     <public type="drawable" name="m3_ic_check_24px" id="0x7f0700f1" />
     <public type="drawable" name="m3_overflow_item_checkbox" id="0x7f0700f2" />
-    <public type="drawable" name="m3_password_eye" id="0x7f0700f3" />
     <public type="drawable" name="m3_popupmenu_background_overlay" id="0x7f0700f4" />
     <public type="drawable" name="m3_selectable_item_background" id="0x7f0700f6" />
     <public type="drawable" name="m3_selectable_item_background_borderless" id="0x7f0700f7" />
@@ -2348,16 +2301,6 @@
     <public type="drawable" name="m3_tabs_background" id="0x7f0700fa" />
     <public type="drawable" name="m3_tabs_line_indicator" id="0x7f0700fb" />
     <public type="drawable" name="m3_tabs_rounded_line_indicator" id="0x7f0700fc" />
-    <public type="drawable" name="mtrl_checkbox_button" id="0x7f07012d" />
-    <public type="drawable" name="mtrl_checkbox_button_checked_unchecked" id="0x7f07012e" />
-    <public type="drawable" name="mtrl_checkbox_button_icon" id="0x7f07012f" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_checked_indeterminate" id="0x7f070130" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_checked_unchecked" id="0x7f070131" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_indeterminate_checked" id="0x7f070132" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_indeterminate_unchecked" id="0x7f070133" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_unchecked_checked" id="0x7f070134" />
-    <public type="drawable" name="mtrl_checkbox_button_icon_unchecked_indeterminate" id="0x7f070135" />
-    <public type="drawable" name="mtrl_checkbox_button_unchecked_checked" id="0x7f070136" />
     <public type="drawable" name="mtrl_close_24px" id="0x7f070137" />
     <public type="drawable" name="mtrl_dialog_background" id="0x7f070138" />
     <public type="drawable" name="mtrl_ic_check_mark" id="0x7f07013d" />
@@ -2366,16 +2309,9 @@
     <public type="drawable" name="mtrl_ic_error" id="0x7f070140" />
     <public type="drawable" name="mtrl_ic_indeterminate" id="0x7f070141" />
     <public type="drawable" name="mtrl_popupmenu_background_overlay" id="0x7f070144" />
-    <public type="drawable" name="mtrl_switch_thumb" id="0x7f070145" />
     <public type="drawable" name="mtrl_switch_thumb_checked" id="0x7f070146" />
-    <public type="drawable" name="mtrl_switch_thumb_checked_pressed" id="0x7f070147" />
-    <public type="drawable" name="mtrl_switch_thumb_checked_unchecked" id="0x7f070148" />
     <public type="drawable" name="mtrl_switch_thumb_pressed" id="0x7f070149" />
-    <public type="drawable" name="mtrl_switch_thumb_pressed_checked" id="0x7f07014a" />
-    <public type="drawable" name="mtrl_switch_thumb_pressed_unchecked" id="0x7f07014b" />
     <public type="drawable" name="mtrl_switch_thumb_unchecked" id="0x7f07014c" />
-    <public type="drawable" name="mtrl_switch_thumb_unchecked_checked" id="0x7f07014d" />
-    <public type="drawable" name="mtrl_switch_thumb_unchecked_pressed" id="0x7f07014e" />
     <public type="drawable" name="mtrl_switch_track" id="0x7f07014f" />
     <public type="drawable" name="mtrl_switch_track_decoration" id="0x7f070150" />
     <public type="drawable" name="mtrl_tabs_default_indicator" id="0x7f070151" />

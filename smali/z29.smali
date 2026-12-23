@@ -426,7 +426,7 @@
     .line 160
     check-cast p0, Lja9;
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 161
     .line 162

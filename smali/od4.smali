@@ -1259,7 +1259,7 @@
 
     .line 59
     .line 60
-    new-instance v8, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;
+    new-instance v8, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;
 
     .line 61
     .line 62
@@ -1318,7 +1318,7 @@
     move-object v10, v8
 
     .line 89
-    invoke-direct/range {v10 .. v17}, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;JJ)V
+    invoke-direct/range {v10 .. v17}, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;JJ)V
 
     .line 90
     .line 91

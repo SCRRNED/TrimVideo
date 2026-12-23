@@ -145,7 +145,7 @@
 
     .line 24
     :cond_0
-    new-instance p0, Lcom/google/firebase/encoders/EncodingException;
+    new-instance p0, Lcom/google/firebase/xncoders/EncodingException;
 
     .line 25
     .line 26

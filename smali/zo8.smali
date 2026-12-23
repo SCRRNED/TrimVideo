@@ -222,11 +222,11 @@
 
     .line 70
     :cond_0
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzgkm;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzgkm;
 
     .line 71
     .line 72
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzgkm;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzgkm;-><init>()V
 
     .line 73
     .line 74
@@ -246,7 +246,7 @@
     move-exception p0
 
     .line 77
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzgkm;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzgkm;
 
     .line 78
     .line 79

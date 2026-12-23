@@ -1525,7 +1525,7 @@
 
     .line 697
     .line 698
-    invoke-static {v2}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v2}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 699
     .line 700
@@ -1544,7 +1544,7 @@
 
     .line 705
     .line 706
-    invoke-virtual {v10, v2, v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {v10, v2, v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 707
     .line 708
@@ -1961,7 +1961,7 @@
 
     .line 919
     .line 920
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 921
     .line 922
@@ -1980,7 +1980,7 @@
 
     .line 927
     .line 928
-    invoke-static {v10, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v10, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 929
     .line 930
@@ -4287,7 +4287,7 @@
 
     .line 2051
     .line 2052
-    invoke-static {v3}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v3}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 2053
     .line 2054
@@ -4314,7 +4314,7 @@
 
     .line 2062
     .line 2063
-    invoke-virtual {v10, v3, v4}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {v10, v3, v4}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 2064
     .line 2065

@@ -372,11 +372,11 @@
 
     .line 126
     :cond_1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzawy;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzawy;
 
     .line 127
     .line 128
-    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zzawy;-><init>()V
+    invoke-direct {v0}, Lcom/google/android/gms/internal/xxs/zzawy;-><init>()V
 
     .line 129
     .line 130
@@ -601,11 +601,11 @@
 
     .line 73
     :cond_1
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzawz;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzawz;
 
     .line 74
     .line 75
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzawz;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzawz;-><init>()V
 
     .line 76
     .line 77
@@ -791,11 +791,11 @@
 
     .line 72
     :cond_0
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzawy;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzawy;
 
     .line 73
     .line 74
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzawy;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzawy;-><init>()V
 
     .line 75
     .line 76

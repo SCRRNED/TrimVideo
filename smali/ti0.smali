@@ -1360,11 +1360,11 @@
 
     .line 154
     :cond_4
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;
 
     .line 155
     .line 156
-    invoke-direct {p1, p0, v0, v3}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
+    invoke-direct {p1, p0, v0, v3}, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
 
     .line 157
     .line 158
@@ -1722,7 +1722,7 @@
 
     .line 297
     :cond_c
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;
 
     .line 298
     .line 299
@@ -1734,7 +1734,7 @@
     move-result v0
 
     .line 303
-    invoke-direct {p1, p0, v0, v3}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
+    invoke-direct {p1, p0, v0, v3}, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
 
     .line 304
     .line 305
@@ -1931,7 +1931,7 @@
 
     .line 392
     :cond_10
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;
 
     .line 393
     .line 394
@@ -1943,7 +1943,7 @@
     move-result v1
 
     .line 398
-    invoke-direct {p1, p0, v1, v3}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
+    invoke-direct {p1, p0, v1, v3}, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;-><init>(Ljava/lang/String;II)V
 
     .line 399
     .line 400
@@ -2117,7 +2117,7 @@
 
     .line 473
     :cond_13
-    instance-of p0, p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigFetchThrottledException;
+    instance-of p0, p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigFetchThrottledException;
 
     .line 474
     .line 475
@@ -2455,7 +2455,7 @@
 
     .line 627
     .line 628
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigFetchThrottledException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigFetchThrottledException;
 
     .line 629
     .line 630

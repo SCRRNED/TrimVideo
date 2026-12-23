@@ -361,7 +361,7 @@
     .line 6
     monitor-exit p0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzjr; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzjr; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 7
     const/4 v0, 0x1
@@ -407,7 +407,7 @@
     .line 25
     throw v1
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzjr; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzjr; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 26
     :catch_0

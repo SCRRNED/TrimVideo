@@ -80,7 +80,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 22
     .line 23
@@ -106,7 +106,7 @@
 
     .line 30
     .line 31
-    invoke-static {v0, v1}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 32
     .line 33

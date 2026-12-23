@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;Lbl7;Ljava/lang/String;Ljava/lang/String;Z)V
+.method public constructor <init>(Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;Lbl7;Ljava/lang/String;Ljava/lang/String;Z)V
     .locals 1
 
     const/4 v0, 0x0
@@ -1685,11 +1685,11 @@
 
     .line 752
     .line 753
-    check-cast v7, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v7, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 754
     .line 755
-    iget-object v1, v7, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v1, v7, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 756
     .line 757

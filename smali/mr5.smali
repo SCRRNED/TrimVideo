@@ -206,7 +206,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzhqp;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzhqp;
 
     .line 2
     .line 3
@@ -270,7 +270,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 2
     .line 3
@@ -286,11 +286,11 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zziht;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zziht;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zziht;-><init>()V
+    invoke-direct {v0}, Lcom/google/android/gms/internal/xxs/zziht;-><init>()V
 
     .line 4
     .line 5

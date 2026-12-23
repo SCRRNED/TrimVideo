@@ -46,7 +46,7 @@
     .line 6
     .line 7
     .line 8
-    new-instance p0, Lcom/google/firebase/encoders/EncodingException;
+    new-instance p0, Lcom/google/firebase/xncoders/EncodingException;
 
     .line 9
     .line 10
@@ -143,7 +143,7 @@
 
     .line 57
     :pswitch_1
-    new-instance p0, Lcom/google/firebase/encoders/EncodingException;
+    new-instance p0, Lcom/google/firebase/xncoders/EncodingException;
 
     .line 58
     .line 59

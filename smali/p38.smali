@@ -1042,7 +1042,7 @@
     .line 9
     invoke-virtual {p0, p1}, Lie8;->b(Z)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 10
     .line 11
@@ -1067,7 +1067,7 @@
 
     .line 19
     :try_start_2
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 20
     .line 21
@@ -1078,7 +1078,7 @@
     .line 24
     throw p1
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 25
     :catch_0
@@ -1098,7 +1098,7 @@
     .line 31
     .line 32
     .line 33
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzdoy;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzdoy;
 
     .line 34
     .line 35

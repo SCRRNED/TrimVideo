@@ -3740,14 +3740,14 @@
     .line 112
     :cond_2
     :try_start_1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzefo;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 113
     .line 114
     const/4 v1, 0x3
 
     .line 115
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 116
     .line 117

@@ -146,7 +146,7 @@
     .line 38
     const-string v6, "com.google.android.gms.ads.ChimeraMobileAdsSettingManagerCreatorImpl"
     :try_end_0
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_0 .. :try_end_0} :catch_2
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -333,7 +333,7 @@
     move-exception v1
 
     .line 120
-    new-instance v2, Lcom/google/android/gms/ads/internal/util/client/zzr;
+    new-instance v2, Lcom/google/android/gms/xds/internal/util/client/zzr;
 
     .line 121
     .line 122
@@ -344,7 +344,7 @@
     .line 125
     throw v2
     :try_end_2
-    .catch Lcom/google/android/gms/ads/internal/util/client/zzr; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Lcom/google/android/gms/xds/internal/util/client/zzr; {:try_start_2 .. :try_end_2} :catch_2
     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/NullPointerException; {:try_start_2 .. :try_end_2} :catch_0
 

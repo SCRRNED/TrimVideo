@@ -4880,7 +4880,7 @@
 
     .line 68
     :cond_3
-    new-instance v6, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance v6, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 69
     .line 70
@@ -4953,7 +4953,7 @@
     .line 99
     move-result-object v4
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zziht; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zziht; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 100
@@ -5008,7 +5008,7 @@
 
     .line 121
     :cond_8
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 122
     .line 123
@@ -5051,7 +5051,7 @@
     .line 140
     :cond_a
     :try_start_3
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 141
     .line 142
@@ -5586,7 +5586,7 @@
     .line 44
     :cond_0
     :try_start_1
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 45
     .line 46

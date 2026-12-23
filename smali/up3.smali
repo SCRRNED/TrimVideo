@@ -420,27 +420,6 @@
 
     .line 186
     :pswitch_2
-    invoke-virtual {v4}, Lmi0;->b()Lum3;
-
-    .line 187
-    .line 188
-    .line 189
-    move-result-object p0
-
-    .line 190
-    invoke-virtual {p0}, Lum3;->b()Lsm3;
-
-    .line 191
-    .line 192
-    .line 193
-    move-result-object p0
-
-    .line 194
-    invoke-virtual {p0}, Lvh3;->a()V
-
-    .line 195
-    .line 196
-    .line 197
     return-object v3
 
     .line 198
@@ -588,7 +567,7 @@
 
     .line 266
     .line 267
-    invoke-static {p0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {p0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 268
     .line 269
@@ -607,7 +586,7 @@
 
     .line 274
     .line 275
-    invoke-static {v2, p0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v2, p0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 276
     .line 277

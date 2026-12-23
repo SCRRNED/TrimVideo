@@ -1837,6 +1837,7 @@
     .line 33
     :cond_1
     const/4 p0, 0x0
+
     return-object p0
 .end method
 

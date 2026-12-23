@@ -287,7 +287,7 @@
     .line 121
     move-result-object v2
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_3
     .catch Ljava/lang/NullPointerException; {:try_start_1 .. :try_end_1} :catch_4
 
     .line 122

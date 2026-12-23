@@ -277,7 +277,7 @@
     .line 47
     invoke-virtual {v0, p1}, Lcl8;->o(Landroid/view/MotionEvent;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzgbq; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzgbq; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 48
     .line 49

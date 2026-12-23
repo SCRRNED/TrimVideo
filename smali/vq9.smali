@@ -6540,11 +6540,11 @@
 
     .line 594
     .line 595
-    check-cast v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 596
     .line 597
-    iget-object v1, v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v1, v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 598
     .line 599

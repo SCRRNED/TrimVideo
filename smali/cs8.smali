@@ -2303,7 +2303,7 @@
     .line 42
     move-result v6
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzat; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzat; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 43
     if-eqz v6, :cond_3c
@@ -4499,7 +4499,7 @@
     const/4 v1, 0x0
 
     .line 1053
-    invoke-static {v1, v0}, Lcom/google/android/gms/internal/ads/zzat;->a(Ljava/lang/RuntimeException;Ljava/lang/String;)Lcom/google/android/gms/internal/ads/zzat;
+    invoke-static {v1, v0}, Lcom/google/android/gms/internal/xxs/zzat;->a(Ljava/lang/RuntimeException;Ljava/lang/String;)Lcom/google/android/gms/internal/xxs/zzat;
 
     .line 1054
     .line 1055
@@ -4509,7 +4509,7 @@
     .line 1057
     throw v0
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzat; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzat; {:try_start_1 .. :try_end_1} :catch_0
 
     .line 1058
     :catch_0

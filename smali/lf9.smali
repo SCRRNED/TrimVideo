@@ -1125,7 +1125,7 @@
 
     .line 105
     :cond_4
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance v2, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 106
     .line 107
@@ -1185,7 +1185,7 @@
 
     .line 128
     :cond_7
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzihu;
+    new-instance v2, Lcom/google/android/gms/internal/xxs/zzihu;
 
     .line 129
     .line 130
@@ -1197,7 +1197,7 @@
     throw v2
     :try_end_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 134
     :goto_2

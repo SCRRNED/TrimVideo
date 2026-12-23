@@ -840,7 +840,7 @@
 
     .line 163
     :cond_6
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzajb;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzajb;
 
     .line 164
     .line 165
@@ -885,7 +885,7 @@
     move-result-object v1
 
     .line 186
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzajb;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzajb;-><init>(Ljava/lang/String;)V
 
     .line 187
     .line 188
@@ -1891,7 +1891,7 @@
     .line 671
     .line 672
     :cond_19
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzajb;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzajb;
 
     .line 673
     .line 674
@@ -1936,7 +1936,7 @@
     move-result-object v1
 
     .line 695
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzajb;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzajb;-><init>(Ljava/lang/String;)V
 
     .line 696
     .line 697

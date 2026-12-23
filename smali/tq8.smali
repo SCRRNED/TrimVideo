@@ -123,14 +123,14 @@
 
     .line 43
     :cond_1
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzgoi;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzgoi;
 
     .line 44
     .line 45
     const/4 p1, 0x3
 
     .line 46
-    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzgoi;-><init>(I)V
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/xxs/zzgoi;-><init>(I)V
 
     .line 47
     .line 48
@@ -189,11 +189,11 @@
     .line 73
     .line 74
     .line 75
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzgoi;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzgoi;
 
     .line 76
     .line 77
-    invoke-direct {p0, v1}, Lcom/google/android/gms/internal/ads/zzgoi;-><init>(I)V
+    invoke-direct {p0, v1}, Lcom/google/android/gms/internal/xxs/zzgoi;-><init>(I)V
 
     .line 78
     .line 79

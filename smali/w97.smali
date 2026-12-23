@@ -594,7 +594,7 @@
     move-exception v0
 
     .line 81
-    new-instance v1, Lcom/google/android/gms/internal/ads/zzcmn;
+    new-instance v1, Lcom/google/android/gms/internal/xxs/zzcmn;
 
     .line 82
     .line 83

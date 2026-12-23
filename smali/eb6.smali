@@ -90,7 +90,7 @@
     .line 21
     move-result p0
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzdx; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzdx; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 22

@@ -342,7 +342,7 @@
     .line 140
     .line 141
     .line 142
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 143
     .line 144
@@ -463,7 +463,7 @@
     .line 198
     .line 199
     .line 200
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 201
     .line 202

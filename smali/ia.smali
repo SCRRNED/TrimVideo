@@ -11,13 +11,13 @@
 
 
 # instance fields
-.field public final a:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+.field public final a:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
 .field public final b:Ljava/util/concurrent/ConcurrentHashMap;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/measurement/api/AppMeasurementSdk;)V
+.method public constructor <init>(Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;)V
     .locals 0
 
     .line 1
@@ -31,7 +31,7 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lia;->a:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    iput-object p1, p0, Lia;->a:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 8
     .line 9
@@ -136,7 +136,7 @@
     move-result v0
 
     .line 38
-    iget-object p0, p0, Lia;->a:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    iget-object p0, p0, Lia;->a:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 39
     .line 40
@@ -169,7 +169,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-virtual {p0, p2}, Lcom/google/android/gms/measurement/api/AppMeasurementSdk;->a(Lzo7;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;->a(Lzo7;)V
 
     .line 56
     .line 57
@@ -211,7 +211,7 @@
 
     .line 75
     .line 76
-    invoke-direct {v0, p0, p2}, Lju6;-><init>(Lcom/google/android/gms/measurement/api/AppMeasurementSdk;Lbt4;)V
+    invoke-direct {v0, p0, p2}, Lju6;-><init>(Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;Lbt4;)V
 
     .line 77
     .line 78

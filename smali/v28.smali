@@ -54,14 +54,14 @@
     .line 4
     .line 5
     .line 6
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzefo;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 7
     .line 8
     const/4 v1, 0x3
 
     .line 9
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 10
     .line 11
@@ -173,7 +173,7 @@
 
     .line 63
     .line 64
-    const-class v6, Lcom/google/android/gms/internal/ads/zzefo;
+    const-class v6, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 65
     .line 66

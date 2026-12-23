@@ -4447,7 +4447,7 @@
 
     .line 1831
     .line 1832
-    instance-of p1, p2, Lcom/google/android/gms/ads/nativead/NativeAd;
+    instance-of p1, p2, Lcom/google/android/gms/xds/nativead/NativeAd;
 
     .line 1833
     .line 1834

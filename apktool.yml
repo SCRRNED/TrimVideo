@@ -1,5 +1,5 @@
 version: 3.0.3-dirty
-apkFileName: TrimVideo-offline.apk
+apkFileName: TrimVideo-v2.apk
 usesFramework:
   ids:
   - 1
@@ -7,10 +7,11 @@ sdkInfo:
   minSdkVersion: 32
   targetSdkVersion: 37
 versionInfo:
-  versionCode: 54
-  versionName: 1.1.29
+  versionCode: 97
+  versionName: 1.1.72
 resourcesInfo:
   packageId: 127
+  packageName: com.psoffritti.trim.video
   sparseEntries: true
 doNotCompress:
 - arsc

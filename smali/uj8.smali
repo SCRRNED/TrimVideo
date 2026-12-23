@@ -149,7 +149,7 @@
     .line 8
     move-result-object p0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzatd; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzatd; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 

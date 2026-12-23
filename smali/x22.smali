@@ -1737,7 +1737,7 @@
 
     .line 343
     .line 344
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzauj;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzauj;
 
     .line 345
     .line 346

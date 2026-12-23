@@ -74,7 +74,7 @@
 
     .line 21
     .line 22
-    const-string v1, "com/google/firebase/sessions//"
+    const-string v1, "com/google/firebase/xessions//"
 
     .line 23
     .line 24

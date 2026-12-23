@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final synthetic A:Lcom/google/android/gms/internal/ads/zzbyy;
+.field public final synthetic A:Lcom/google/android/gms/internal/xxs/zzbyy;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/internal/ads/zzbyy;)V
+.method public constructor <init>(Lcom/google/android/gms/internal/xxs/zzbyy;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lz97;->A:Lcom/google/android/gms/internal/ads/zzbyy;
+    iput-object p1, p0, Lz97;->A:Lcom/google/android/gms/internal/xxs/zzbyy;
 
     .line 5
     .line 6
@@ -65,11 +65,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lz97;->A:Lcom/google/android/gms/internal/ads/zzbyy;
+    iget-object p0, p0, Lz97;->A:Lcom/google/android/gms/internal/xxs/zzbyy;
 
     .line 7
     .line 8
-    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzbyy;->b:Lg83;
+    iget-object p0, p0, Lcom/google/android/gms/internal/xxs/zzbyy;->b:Lg83;
 
     .line 9
     .line 10
@@ -212,11 +212,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object p0, p0, Lz97;->A:Lcom/google/android/gms/internal/ads/zzbyy;
+    iget-object p0, p0, Lz97;->A:Lcom/google/android/gms/internal/xxs/zzbyy;
 
     .line 7
     .line 8
-    iget-object p0, p0, Lcom/google/android/gms/internal/ads/zzbyy;->b:Lg83;
+    iget-object p0, p0, Lcom/google/android/gms/internal/xxs/zzbyy;->b:Lg83;
 
     .line 9
     .line 10

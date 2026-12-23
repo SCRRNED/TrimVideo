@@ -1168,7 +1168,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lcom/google/firebase/analytics/connector/internal/AnalyticsConnectorRegistrar;->zza(Loi0;)Lha;
+    invoke-static {p1}, Lcom/google/firebase/xlytics/connector/internal/AnalyticsConnectorRegistrar;->zza(Loi0;)Lha;
 
     .line 2
     .line 3

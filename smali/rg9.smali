@@ -14214,7 +14214,7 @@
     .line 120
     move-result v2
     :try_end_3
-    .catch Lcom/google/android/gms/internal/ads/zziht; {:try_start_3 .. :try_end_3} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zziht; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     .line 121
@@ -16720,7 +16720,7 @@
     .line 1358
     invoke-virtual {v1, v15, v3}, Lrg9;->s(ILjava/lang/Object;)V
     :try_end_4
-    .catch Lcom/google/android/gms/internal/ads/zziht; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zziht; {:try_start_4 .. :try_end_4} :catch_0
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     .line 1359

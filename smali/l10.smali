@@ -309,96 +309,34 @@
 
 
 # virtual methods
-.method public a()Z
+ .method public a()Z
     .locals 3
 
-    .line 1
     iget-object v0, p0, Ll10;->B:Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    check-cast v0, Lmi0;
+    check-cast v0, Landroid/app/Activity;
 
-    .line 4
-    .line 5
-    iget-object v1, v0, Lli0;->A:Llt2;
+    new-instance v1, Landroid/content/Intent;
 
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+    const-string v2, "android.intent.action.VIEW"
 
-    .line 8
-    .line 9
-    .line 10
-    move-result v2
+    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 11
-    if-nez v2, :cond_0
+    const-string v2, "https://github.com/SCRRNED/TrimVideo"
 
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Landroid/app/Activity;->isDestroyed()Z
+    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
+    move-result-object v2
 
-    .line 17
-    if-nez v0, :cond_0
+    invoke-virtual {v1, v2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
 
-    .line 18
-    .line 19
-    iget-object v0, v1, Llt2;->I:Lzs2;
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
 
-    .line 20
-    .line 21
-    sget-object v2, Lzs2;->D:Lzs2;
+    const/4 v0, 0x0
 
-    .line 22
-    .line 23
-    invoke-virtual {v0, v2}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-ltz v0, :cond_0
-
-    .line 28
-    .line 29
-    iget-object p0, p0, Ll10;->C:Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    check-cast p0, Lk9;
-
-    .line 32
-    .line 33
-    invoke-virtual {p0}, Landroid/app/Dialog;->show()V
-
-    .line 34
-    .line 35
-    .line 36
-    const/4 p0, 0x1
-
-    .line 37
-    return p0
-
-    .line 38
-    :cond_0
-    invoke-virtual {v1, p0}, Llt2;->t1(Lht2;)V
-
-    .line 39
-    .line 40
-    .line 41
-    const/4 p0, 0x0
-
-    .line 42
-    return p0
+    return v0
 .end method
+
 
 .method public final i(Lit2;)V
     .locals 0

@@ -367,7 +367,7 @@
     .line 65
     invoke-virtual {v0, v2, v7}, Lbq9;->e(Ljava/lang/String;Lvn9;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzati; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzati; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 66
     .line 67

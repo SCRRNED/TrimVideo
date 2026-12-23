@@ -1760,7 +1760,7 @@
     .line 139
     throw p0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 140
     :catch_0
@@ -2019,7 +2019,7 @@
     .line 266
     throw p0
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 267
     :catch_1
@@ -2288,7 +2288,7 @@
     .line 396
     throw p1
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 397
     :catch_2
@@ -3388,7 +3388,7 @@
     .line 31
     invoke-static {p0, v0}, Lp89;->y(Lkf9;Lrf9;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 32
     .line 33
@@ -3528,7 +3528,7 @@
     .line 98
     move-result-object p0
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 99
     new-instance v0, Llk8;

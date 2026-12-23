@@ -208,7 +208,7 @@
 
     .line 26
     .line 27
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 28
     .line 29
@@ -253,7 +253,7 @@
 
     .line 48
     .line 49
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 50
     .line 51
@@ -426,7 +426,7 @@
     .line 133
     move-result-object p0
     :try_end_0
-    .catch Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 134
     return-object p0

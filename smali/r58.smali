@@ -1578,14 +1578,14 @@
 
     .line 49
     .line 50
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v2, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 51
     .line 52
     const/4 v3, 0x3
 
     .line 53
-    invoke-direct {v2, v3, v0}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v2, v3, v0}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 54
     .line 55

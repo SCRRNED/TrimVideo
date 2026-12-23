@@ -569,11 +569,11 @@
     .line 114
     .line 115
     :cond_2
-    new-instance v1, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v1, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 116
     .line 117
-    invoke-direct {v1, v12, v0}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v1, v12, v0}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 118
     .line 119
@@ -1076,7 +1076,7 @@
 
     .line 348
     .line 349
-    new-instance v1, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v1, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 350
     .line 351
@@ -1088,7 +1088,7 @@
     move-result-object v2
 
     .line 355
-    invoke-direct {v1, v12, v2}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v1, v12, v2}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 356
     .line 357
@@ -1243,11 +1243,11 @@
     .line 424
     .line 425
     .line 426
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v2, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 427
     .line 428
-    invoke-direct {v2, v12, v0}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v2, v12, v0}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 429
     .line 430

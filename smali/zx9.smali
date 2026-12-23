@@ -33,7 +33,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/google/android/gms/ads/internal/overlay/AdOverlayInfoParcel;->Z:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v0, Lcom/google/android/gms/xds/internal/overlay/AdOverlayInfoParcel;->Z:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 2
     .line 3

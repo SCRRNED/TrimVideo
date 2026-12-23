@@ -986,7 +986,7 @@
     .line 421
     .line 422
     :cond_13
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzefo;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 423
     .line 424
@@ -1013,7 +1013,7 @@
     const/4 v2, 0x2
 
     .line 435
-    invoke-direct {v0, v2, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 436
     .line 437
@@ -1022,14 +1022,14 @@
 
     .line 439
     :cond_14
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzefo;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzefo;
 
     .line 440
     .line 441
     const/4 v1, 0x1
 
     .line 442
-    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 443
     .line 444

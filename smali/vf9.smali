@@ -674,7 +674,7 @@
     .line 26
     invoke-interface/range {v0 .. v5}, Lah9;->f(Ljava/lang/Object;[BIILwb6;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -984,11 +984,11 @@
 
     .line 44
     :cond_1
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzijj;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzijj;
 
     .line 45
     .line 46
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzijj;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzijj;-><init>()V
 
     .line 47
     .line 48

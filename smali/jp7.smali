@@ -658,7 +658,7 @@
 
     .line 133
     .line 134
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 135
     .line 136
@@ -670,7 +670,7 @@
 
     .line 139
     .line 140
-    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 141
     .line 142
@@ -1640,7 +1640,7 @@
     monitor-exit v10
 
     .line 579
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 580
     .line 581
@@ -1652,7 +1652,7 @@
 
     .line 584
     .line 585
-    invoke-direct {v0, v2, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 586
     .line 587
@@ -2130,7 +2130,7 @@
     .line 781
     .line 782
     :cond_15
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 783
     .line 784
@@ -2142,7 +2142,7 @@
 
     .line 787
     .line 788
-    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 789
     .line 790

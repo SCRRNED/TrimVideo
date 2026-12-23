@@ -2691,7 +2691,7 @@
     .line 96
     move-result p0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 97
     if-eqz p0, :cond_3

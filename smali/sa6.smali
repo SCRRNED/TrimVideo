@@ -1214,7 +1214,7 @@
     .line 3
     invoke-virtual {v0, p1, p2, p3, p4}, Lvu5;->b(JJ)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzjr; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzjr; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 4
     .line 5
@@ -1226,7 +1226,7 @@
     move-exception p1
 
     .line 8
-    new-instance p2, Lcom/google/android/gms/internal/ads/zzafj;
+    new-instance p2, Lcom/google/android/gms/internal/xxs/zzafj;
 
     .line 9
     .line 10
@@ -1234,7 +1234,7 @@
 
     .line 11
     .line 12
-    invoke-direct {p2, p1, p0}, Lcom/google/android/gms/internal/ads/zzafj;-><init>(Ljava/lang/Exception;Lg3a;)V
+    invoke-direct {p2, p1, p0}, Lcom/google/android/gms/internal/xxs/zzafj;-><init>(Ljava/lang/Exception;Lg3a;)V
 
     .line 13
     .line 14

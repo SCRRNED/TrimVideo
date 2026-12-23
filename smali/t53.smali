@@ -165,6 +165,8 @@
 .method public final m(Ljava/util/List;)V
     .locals 4
 
+    return-void
+
     .line 1
     sget-object v0, Lkq3;->d0:Lbt4;
 
@@ -205,6 +207,12 @@
     .line 20
     .line 21
     invoke-direct {v2, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const/high16 v3, 0x14000000
+
+    invoke-virtual {v2, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    move-result-object v3
 
     .line 22
     .line 23
@@ -281,6 +289,8 @@
 
 .method public final o(Ljava/util/List;)V
     .locals 4
+
+    return-void
 
     .line 1
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J

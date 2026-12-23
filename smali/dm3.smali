@@ -986,7 +986,7 @@
 
     .line 58
     .line 59
-    invoke-static {p0}, Lcom/google/android/gms/internal/ads/zzat;->b(Ljava/lang/String;)Lcom/google/android/gms/internal/ads/zzat;
+    invoke-static {p0}, Lcom/google/android/gms/internal/xxs/zzat;->b(Ljava/lang/String;)Lcom/google/android/gms/internal/xxs/zzat;
 
     .line 60
     .line 61

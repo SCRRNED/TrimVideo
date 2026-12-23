@@ -638,7 +638,7 @@
 
     .line 69
     :goto_2
-    const-class v1, Lcom/google/ads/mediation/admob/AdMobAdapter;
+    const-class v1, Lcom/google/xxs/mediation/admob/AdMobAdapter;
 
     .line 70
     .line 71

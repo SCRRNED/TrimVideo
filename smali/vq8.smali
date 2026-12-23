@@ -260,11 +260,11 @@
     .line 102
     .line 103
     .line 104
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzgoi;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzgoi;
 
     .line 105
     .line 106
-    invoke-direct {p0, v1}, Lcom/google/android/gms/internal/ads/zzgoi;-><init>(I)V
+    invoke-direct {p0, v1}, Lcom/google/android/gms/internal/xxs/zzgoi;-><init>(I)V
 
     .line 107
     .line 108

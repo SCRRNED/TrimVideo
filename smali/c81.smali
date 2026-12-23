@@ -768,7 +768,7 @@
     return-void
 .end method
 
-.method public static r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+.method public static r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -781,7 +781,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0, p1, v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {p0, p1, v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 7
     .line 8

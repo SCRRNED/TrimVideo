@@ -6,9 +6,9 @@
 # static fields
 .field public static final b:Ljava/lang/Object;
 
-.field public static c:Z = false
+.field public static c:Z
 
-.field public static d:Z = false
+.field public static d:Z
 
 .field public static final e:Ljava/util/HashSet;
 

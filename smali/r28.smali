@@ -188,14 +188,14 @@
     .line 6
     .line 7
     .line 8
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzeic;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzeic;
 
     .line 9
     .line 10
     const/4 v0, 0x1
 
     .line 11
-    invoke-direct {p1, v0}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(I)V
 
     .line 12
     .line 13

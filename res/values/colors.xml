@@ -39,7 +39,7 @@
     <color name="foreground_material_dark">@android:color/white</color>
     <color name="foreground_material_light">@android:color/black</color>
     <color name="highlighted_text_material_dark">#6680cbc4</color>
-    <color name="ic_launcher_background">#5B8CFF</color>
+    <color name="ic_launcher_background">#5b8cff</color>
     <color name="m3_ref_palette_error20">#ff601410</color>
     <color name="m3_ref_palette_error30">#ff8c1d18</color>
     <color name="m3_ref_palette_error80">#fff2b8b5</color>
@@ -156,5 +156,5 @@
     <color name="tooltip_background_dark">#e6616161</color>
     <color name="tooltip_background_light">#e6ffffff</color>
     <color name="tutorial">#26a69a</color>
-    <color name="yellow500">#ffeb3b</color>
+    <color name="yellow500">#00000000</color>
 </resources>

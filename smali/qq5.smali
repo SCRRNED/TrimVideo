@@ -181,7 +181,7 @@
     .line 64
     invoke-virtual {v3, v5}, Lkj4;->j(Lh85;)Ljava/lang/Object;
     :try_end_0
-    .catch Lcom/google/android/datatransport/runtime/synchronization/SynchronizationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/xatatransport/runtime/synchronization/SynchronizationException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 65

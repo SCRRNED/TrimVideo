@@ -353,7 +353,7 @@
 
     .line 125
     :cond_8
-    instance-of v0, p0, Lcom/google/android/gms/ads/nativead/NativeAd;
+    instance-of v0, p0, Lcom/google/android/gms/xds/nativead/NativeAd;
 
     .line 126
     .line 127
@@ -361,11 +361,11 @@
 
     .line 128
     .line 129
-    check-cast p0, Lcom/google/android/gms/ads/nativead/NativeAd;
+    check-cast p0, Lcom/google/android/gms/xds/nativead/NativeAd;
 
     .line 130
     .line 131
-    invoke-virtual {p0}, Lcom/google/android/gms/ads/nativead/NativeAd;->c()Lyf4;
+    invoke-virtual {p0}, Lcom/google/android/gms/xds/nativead/NativeAd;->c()Lyf4;
 
     .line 132
     .line 133
@@ -552,7 +552,7 @@
 
     .line 68
     :cond_2
-    instance-of p0, p3, Lcom/google/android/gms/ads/nativead/NativeAd;
+    instance-of p0, p3, Lcom/google/android/gms/xds/nativead/NativeAd;
 
     .line 69
     .line 70
@@ -560,7 +560,7 @@
 
     .line 71
     .line 72
-    check-cast p3, Lcom/google/android/gms/ads/nativead/NativeAd;
+    check-cast p3, Lcom/google/android/gms/xds/nativead/NativeAd;
 
     .line 73
     .line 74
@@ -705,7 +705,7 @@
     .line 147
     .line 148
     .line 149
-    invoke-virtual {p3}, Lcom/google/android/gms/ads/nativead/NativeAd;->b()Ljava/lang/String;
+    invoke-virtual {p3}, Lcom/google/android/gms/xds/nativead/NativeAd;->b()Ljava/lang/String;
 
     .line 150
     .line 151
@@ -816,7 +816,7 @@
     .line 203
     .line 204
     .line 205
-    invoke-virtual {p3}, Lcom/google/android/gms/ads/nativead/NativeAd;->a()Ljava/lang/String;
+    invoke-virtual {p3}, Lcom/google/android/gms/xds/nativead/NativeAd;->a()Ljava/lang/String;
 
     .line 206
     .line 207
@@ -958,7 +958,7 @@
     .line 275
     .line 276
     .line 277
-    invoke-virtual {p0, p3}, Llh3;->setNativeAd(Lcom/google/android/gms/ads/nativead/NativeAd;)V
+    invoke-virtual {p0, p3}, Llh3;->setNativeAd(Lcom/google/android/gms/xds/nativead/NativeAd;)V
 
     .line 278
     .line 279

@@ -820,7 +820,7 @@
 
     .line 347
     .line 348
-    invoke-static {v4}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v4}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 349
     .line 350
@@ -846,7 +846,7 @@
 
     .line 357
     .line 358
-    invoke-virtual {v4, v8, v1}, Lcom/google/firebase/analytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {v4, v8, v1}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->a(Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 359
     .line 360
@@ -943,11 +943,11 @@
 
     .line 407
     .line 408
-    const-string v6, "market://details?id="
+    const-string v6, "https://github.com/SCRRNED/TrimVideo"
 
     .line 409
     .line 410
-    invoke-virtual {v6, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 411
     .line 412
@@ -993,11 +993,11 @@
 
     .line 432
     .line 433
-    const-string v6, "https://play.google.com/store/apps/details?id="
+    const-string v6, "https://github.com/SCRRNED/TrimVideo"
 
     .line 434
     .line 435
-    invoke-virtual {v6, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 436
     .line 437
@@ -1047,7 +1047,7 @@
 
     .line 460
     .line 461
-    invoke-static {v0}, Lcom/google/firebase/analytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/analytics/FirebaseAnalytics;
+    invoke-static {v0}, Lcom/google/firebase/xlytics/FirebaseAnalytics;->getInstance(Landroid/content/Context;)Lcom/google/firebase/xlytics/FirebaseAnalytics;
 
     .line 462
     .line 463
@@ -1066,7 +1066,7 @@
 
     .line 468
     .line 469
-    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/analytics/FirebaseAnalytics;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Lc81;->r(Lcom/google/firebase/xlytics/FirebaseAnalytics;Ljava/lang/String;)V
 
     .line 470
     .line 471

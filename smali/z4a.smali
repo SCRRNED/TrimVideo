@@ -2390,11 +2390,11 @@
 
     .line 23
     :goto_0
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzenh;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzenh;
 
     .line 24
     .line 25
-    invoke-direct {v0, v1, p1}, Lcom/google/android/gms/internal/ads/zzenh;-><init>(ILlz7;)V
+    invoke-direct {v0, v1, p1}, Lcom/google/android/gms/internal/xxs/zzenh;-><init>(ILlz7;)V
 
     .line 26
     .line 27

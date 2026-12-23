@@ -623,7 +623,7 @@
     .line 118
     invoke-direct {p0, v6}, Lif9;-><init>([B)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 119
     .line 120
@@ -789,7 +789,7 @@
     .line 198
     invoke-direct {v2, v5}, Lif9;-><init>([B)V
     :try_end_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 199
     .line 200
@@ -1139,7 +1139,7 @@
     .line 4
     move-result-object p0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 5
     return-object p0

@@ -3116,7 +3116,7 @@
 
     .line 27
     :cond_0
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzhfk;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzhfk;
 
     .line 28
     .line 29

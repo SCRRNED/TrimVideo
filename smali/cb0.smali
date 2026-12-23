@@ -1103,11 +1103,11 @@
 
     .line 459
     .line 460
-    check-cast v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 461
     .line 462
-    iget-object v1, v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v1, v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 463
     .line 464
@@ -2879,11 +2879,11 @@
 
     .line 1330
     .line 1331
-    check-cast v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 1332
     .line 1333
-    iget-object v1, v1, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v1, v1, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 1334
     .line 1335

@@ -1154,7 +1154,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lcom/google/firebase/abt/component/AbtRegistrar;->a(Lkq6;)Ln3;
+    invoke-static {p1}, Lcom/google/firebase/xbt/component/AbtRegistrar;->a(Lkq6;)Ln3;
 
     .line 2
     .line 3

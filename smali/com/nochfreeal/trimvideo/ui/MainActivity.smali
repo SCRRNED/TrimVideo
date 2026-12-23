@@ -250,7 +250,7 @@
     move-result v5
 
     .line 31
-    if-eqz v5, :cond_1
+    goto/16 :goto_3
 
     .line 32
     .line 33
@@ -258,7 +258,6 @@
 
     .line 34
     .line 35
-    :cond_1
     new-instance v5, Ljava/io/File;
 
     .line 36
@@ -292,7 +291,7 @@
     move-result-object v5
 
     .line 52
-    if-nez v5, :cond_2
+    if-nez v5, :cond_1
 
     .line 53
     .line 54
@@ -300,7 +299,7 @@
 
     .line 55
     .line 56
-    :cond_2
+    :cond_1
     new-instance v6, Ljava/util/ArrayList;
 
     .line 57
@@ -317,7 +316,7 @@
 
     .line 63
     :goto_0
-    if-ge v8, v7, :cond_4
+    if-ge v8, v7, :cond_3
 
     .line 64
     .line 65
@@ -342,7 +341,7 @@
     move-result v10
 
     .line 76
-    if-eqz v10, :cond_3
+    if-eqz v10, :cond_2
 
     .line 77
     .line 78
@@ -351,7 +350,7 @@
     .line 79
     .line 80
     .line 81
-    :cond_3
+    :cond_2
     add-int/lit8 v8, v8, 0x1
 
     .line 82
@@ -359,7 +358,7 @@
     goto :goto_0
 
     .line 84
-    :cond_4
+    :cond_3
     new-instance v5, Ljava/util/ArrayList;
 
     .line 85
@@ -393,7 +392,7 @@
 
     .line 100
     :goto_1
-    if-ge v8, v7, :cond_5
+    if-ge v8, v7, :cond_4
 
     .line 101
     .line 102
@@ -438,7 +437,7 @@
     goto :goto_1
 
     .line 123
-    :cond_5
+    :cond_4
     new-instance v6, Ljava/util/ArrayList;
 
     .line 124
@@ -459,9 +458,9 @@
     move v8, v1
 
     .line 133
-    :cond_6
+    :cond_5
     :goto_2
-    if-ge v8, v7, :cond_7
+    if-ge v8, v7, :cond_6
 
     .line 134
     .line 135
@@ -492,7 +491,7 @@
     move-result v10
 
     .line 148
-    if-nez v10, :cond_6
+    if-nez v10, :cond_5
 
     .line 149
     .line 150
@@ -504,7 +503,7 @@
     goto :goto_2
 
     .line 154
-    :cond_7
+    :cond_6
     invoke-virtual {v6}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 155
@@ -513,7 +512,7 @@
     move-result v0
 
     .line 158
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_7
 
     .line 159
     .line 160
@@ -521,7 +520,7 @@
 
     .line 161
     .line 162
-    :cond_8
+    :cond_7
     invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
 
     .line 163
@@ -533,8 +532,8 @@
     move v5, v1
 
     .line 167
-    :cond_9
-    if-ge v5, v0, :cond_c
+    :cond_8
+    if-ge v5, v0, :cond_b
 
     .line 168
     .line 169
@@ -570,7 +569,7 @@
     move-result v7
 
     .line 185
-    if-eqz v7, :cond_9
+    if-eqz v7, :cond_8
 
     .line 186
     .line 187
@@ -713,7 +712,7 @@
 
     .line 258
     .line 259
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_a
 
     .line 260
     .line 261
@@ -729,7 +728,7 @@
     move-result v0
 
     .line 267
-    if-nez v0, :cond_a
+    if-nez v0, :cond_9
 
     .line 268
     .line 269
@@ -758,7 +757,7 @@
     .line 280
     .line 281
     .line 282
-    :cond_a
+    :cond_9
     new-instance v0, Lh53;
 
     .line 283
@@ -790,7 +789,7 @@
     return-void
 
     .line 299
-    :cond_b
+    :cond_a
     const-string v0, "monetization"
 
     .line 300
@@ -806,7 +805,7 @@
     throw v0
 
     .line 306
-    :cond_c
+    :cond_b
     :goto_4
     new-instance v0, Landroid/content/Intent;
 

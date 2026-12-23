@@ -1039,7 +1039,7 @@
     throw p0
 .end method
 
-.method public setNativeAd(Lcom/google/android/gms/ads/nativead/NativeAd;)V
+.method public setNativeAd(Lcom/google/android/gms/xds/nativead/NativeAd;)V
     .locals 0
 
     .line 1
@@ -1056,7 +1056,7 @@
     .line 6
     :cond_0
     :try_start_0
-    invoke-virtual {p1}, Lcom/google/android/gms/ads/nativead/NativeAd;->d()Lc92;
+    invoke-virtual {p1}, Lcom/google/android/gms/xds/nativead/NativeAd;->d()Lc92;
 
     .line 7
     .line 8

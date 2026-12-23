@@ -4791,7 +4791,7 @@
     .line 1165
     move-result v7
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 1166
     if-eqz v7, :cond_25
@@ -4847,7 +4847,7 @@
     move-exception v0
 
     .line 1189
-    new-instance v7, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance v7, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 1190
     .line 1191
@@ -4858,7 +4858,7 @@
     .line 1194
     throw v7
     :try_end_4
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_4 .. :try_end_4} :catch_3
 
     .line 1195
     :catch_3
@@ -4908,7 +4908,7 @@
     move-exception v0
 
     .line 1214
-    new-instance v5, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance v5, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 1215
     .line 1216
@@ -4919,7 +4919,7 @@
     .line 1219
     throw v5
     :try_end_6
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_6 .. :try_end_6} :catch_4
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_6 .. :try_end_6} :catch_4
 
     .line 1220
     :catch_4
@@ -4928,7 +4928,7 @@
     :try_start_7
     invoke-virtual {v2, v4, v6}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
     :try_end_7
-    .catch Lcom/google/android/gms/internal/ads/zzfmq; {:try_start_7 .. :try_end_7} :catch_2
+    .catch Lcom/google/android/gms/internal/xxs/zzfmq; {:try_start_7 .. :try_end_7} :catch_2
 
     .line 1221
     .line 1222

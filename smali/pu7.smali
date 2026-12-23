@@ -4532,7 +4532,7 @@
     return v0
 .end method
 
-.method public z(Ljava/lang/String;)Lcom/google/android/datatransport/cct/CctBackendFactory;
+.method public z(Ljava/lang/String;)Lcom/google/android/xatatransport/cct/CctBackendFactory;
     .locals 13
 
     .line 1
@@ -4605,7 +4605,7 @@
 
     .line 32
     .line 33
-    const-class v7, Lcom/google/android/datatransport/runtime/backends/TransportBackendDiscovery;
+    const-class v7, Lcom/google/android/xatatransport/runtime/backends/TransportBackendDiscovery;
 
     .line 34
     .line 35
@@ -4891,7 +4891,7 @@
     move-result-object p1
 
     .line 166
-    const-class v2, Lcom/google/android/datatransport/cct/CctBackendFactory;
+    const-class v2, Lcom/google/android/xatatransport/cct/CctBackendFactory;
 
     .line 167
     .line 168
@@ -4919,7 +4919,7 @@
     move-result-object p1
 
     .line 180
-    check-cast p1, Lcom/google/android/datatransport/cct/CctBackendFactory;
+    check-cast p1, Lcom/google/android/xatatransport/cct/CctBackendFactory;
     :try_end_1
     .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_5
     .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_4

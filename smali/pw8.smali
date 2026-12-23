@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;Lmg9;J)V
+.method public constructor <init>(Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;Lmg9;J)V
     .locals 0
 
     const/4 p1, 0x0

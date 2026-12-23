@@ -219,7 +219,7 @@
     sget-object v1, Lh17;->ka:Ld17;
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_1
 
     .line 43
     .line 44
@@ -244,7 +244,7 @@
     move-result-object v1
     :try_end_1
     .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_0
 
     .line 54
     :try_start_2
@@ -392,7 +392,7 @@
     invoke-interface {v0, v1, v2, v3, p0}, Ljava/util/concurrent/ScheduledExecutorService;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
     :try_end_2
     .catch Ljava/lang/IllegalArgumentException; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_2 .. :try_end_2} :catch_1
 
     .line 125
     .line 126

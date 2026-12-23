@@ -58,11 +58,11 @@
     .line 6
     .line 7
     :try_start_0
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzbvb;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzbvb;
 
     .line 8
     .line 9
-    invoke-direct {p1}, Lcom/google/android/gms/internal/ads/zzbvb;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/gms/internal/xxs/zzbvb;-><init>()V
 
     .line 10
     .line 11
@@ -83,7 +83,7 @@
 
     .line 18
     :cond_0
-    new-instance v1, Lcom/google/android/gms/internal/ads/zzbvb;
+    new-instance v1, Lcom/google/android/gms/internal/xxs/zzbvb;
 
     .line 19
     .line 20

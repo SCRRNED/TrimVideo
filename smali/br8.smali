@@ -1594,8 +1594,8 @@
     .line 3
     monitor-enter v0
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzavw; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzavs; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzavw; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzavs; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 4
     :try_start_1
@@ -1690,8 +1690,8 @@
     :try_start_2
     throw p1
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzavw; {:try_start_2 .. :try_end_2} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzavs; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzavw; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzavs; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 45
     :catch_0
@@ -1754,8 +1754,8 @@
     .line 14
     monitor-enter v1
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzavw; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzavs; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzavw; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzavs; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     .line 15
@@ -1798,8 +1798,8 @@
     :try_start_3
     throw p0
     :try_end_3
-    .catch Lcom/google/android/gms/internal/ads/zzavw; {:try_start_3 .. :try_end_3} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzavs; {:try_start_3 .. :try_end_3} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzavw; {:try_start_3 .. :try_end_3} :catch_1
+    .catch Lcom/google/android/gms/internal/xxs/zzavs; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     .line 29
@@ -1847,7 +1847,7 @@
     .line 42
     .line 43
     .line 44
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzgoi;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzgoi;
 
     .line 45
     .line 46

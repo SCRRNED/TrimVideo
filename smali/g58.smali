@@ -743,7 +743,7 @@
     .line 291
     .line 292
     .line 293
-    new-instance v9, Lcom/google/android/gms/ads/internal/overlay/AdOverlayInfoParcel;
+    new-instance v9, Lcom/google/android/gms/xds/internal/overlay/AdOverlayInfoParcel;
 
     .line 294
     .line 295
@@ -796,7 +796,7 @@
 
     .line 317
     .line 318
-    invoke-direct/range {v9 .. v17}, Lcom/google/android/gms/ads/internal/overlay/AdOverlayInfoParcel;-><init>(Lgb7;Lo66;Llz9;Lka6;Lot5;Lli7;Lst7;Ljava/lang/String;)V
+    invoke-direct/range {v9 .. v17}, Lcom/google/android/gms/xds/internal/overlay/AdOverlayInfoParcel;-><init>(Lgb7;Lo66;Llz9;Lka6;Lot5;Lli7;Lst7;Ljava/lang/String;)V
 
     .line 319
     .line 320

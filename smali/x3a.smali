@@ -1309,7 +1309,7 @@
     .line 594
     :goto_d
     :try_start_6
-    new-instance v1, Lcom/google/android/gms/internal/ads/zzwj;
+    new-instance v1, Lcom/google/android/gms/internal/xxs/zzwj;
 
     .line 595
     .line 596

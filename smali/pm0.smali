@@ -89,7 +89,7 @@
 
     .line 16
     .line 17
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 18
     .line 19
@@ -134,7 +134,7 @@
 
     .line 38
     .line 39
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 40
     .line 41

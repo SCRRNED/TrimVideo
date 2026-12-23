@@ -3560,7 +3560,7 @@
 
     .line 50
     :cond_1
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzifd;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzifd;
 
     .line 51
     .line 52
@@ -4090,7 +4090,7 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzifd;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzifd;
 
     .line 2
     .line 3

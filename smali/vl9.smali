@@ -384,7 +384,7 @@
 
     .line 29
     :goto_0
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzjb;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzjb;
 
     .line 30
     .line 31

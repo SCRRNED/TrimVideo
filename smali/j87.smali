@@ -358,7 +358,7 @@
     move-result-object p0
 
     .line 21
-    check-cast p0, Lcom/google/android/gms/ads/mediation/rtb/RtbAdapter;
+    check-cast p0, Lcom/google/android/gms/xds/mediation/rtb/RtbAdapter;
 
     .line 22
     .line 23
@@ -366,7 +366,7 @@
 
     .line 24
     .line 25
-    invoke-direct {p1, p0}, Lx97;-><init>(Lcom/google/android/gms/ads/mediation/rtb/RtbAdapter;)V
+    invoke-direct {p1, p0}, Lx97;-><init>(Lcom/google/android/gms/xds/mediation/rtb/RtbAdapter;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -805,11 +805,11 @@
 
     .line 116
     .line 117
-    new-instance v2, Lcom/google/ads/mediation/admob/AdMobAdapter;
+    new-instance v2, Lcom/google/xxs/mediation/admob/AdMobAdapter;
 
     .line 118
     .line 119
-    invoke-direct {v2}, Lcom/google/ads/mediation/admob/AdMobAdapter;-><init>()V
+    invoke-direct {v2}, Lcom/google/xxs/mediation/admob/AdMobAdapter;-><init>()V
 
     .line 120
     .line 121
@@ -850,11 +850,11 @@
 
     .line 137
     .line 138
-    new-instance v2, Lcom/google/android/gms/ads/mediation/customevent/CustomEventAdapter;
+    new-instance v2, Lcom/google/android/gms/xds/mediation/customevent/CustomEventAdapter;
 
     .line 139
     .line 140
-    invoke-direct {v2}, Lcom/google/android/gms/ads/mediation/customevent/CustomEventAdapter;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/gms/xds/mediation/customevent/CustomEventAdapter;-><init>()V
 
     .line 141
     .line 142

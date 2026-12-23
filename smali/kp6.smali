@@ -4,5 +4,5 @@
 
 
 # virtual methods
-.method public abstract q(Lcom/google/android/gms/internal/ads/zzauj;)V
+.method public abstract q(Lcom/google/android/gms/internal/xxs/zzauj;)V
 .end method

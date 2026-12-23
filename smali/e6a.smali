@@ -2282,11 +2282,11 @@
 
     .line 50
     .line 51
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzup;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzup;
 
     .line 52
     .line 53
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzuz;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzuz;
 
     .line 54
     .line 55

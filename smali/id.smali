@@ -244,7 +244,7 @@
 
     .line 97
     .line 98
-    check-cast v0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;
+    check-cast v0, Lcom/google/android/xatatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;
 
     .line 99
     .line 100
@@ -256,7 +256,7 @@
 
     .line 103
     .line 104
-    sget v1, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;->A:I
+    sget v1, Lcom/google/android/xatatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;->A:I
 
     .line 105
     .line 106

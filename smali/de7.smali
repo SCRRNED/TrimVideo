@@ -1700,7 +1700,7 @@
     :catch_0
     move-exception p0
 
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 35
     invoke-direct {v0, p0}, Ljava/lang/Exception;-><init>(Ljava/lang/Throwable;)V

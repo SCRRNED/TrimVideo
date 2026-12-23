@@ -139,7 +139,7 @@
     .line 41
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
     :try_end_0
-    .catch Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 42
     .line 43
@@ -3027,7 +3027,7 @@
 
     .line 81
     .line 82
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 83
     .line 84
@@ -3072,7 +3072,7 @@
 
     .line 103
     .line 104
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 105
     .line 106
@@ -3210,7 +3210,7 @@
     move-exception p0
 
     .line 167
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 168
     .line 169

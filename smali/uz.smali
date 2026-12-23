@@ -6450,7 +6450,7 @@
     .line 78
     iput-object v2, v4, Lxk8;->C:[B
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_2 .. :try_end_2} :catch_2
     .catch Ljava/lang/NullPointerException; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 

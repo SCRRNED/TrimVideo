@@ -1256,7 +1256,7 @@
 
     .line 41
     .line 42
-    invoke-static {p0, p1}, Lcom/google/android/gms/internal/ads/zzjr;->a(Ljava/lang/RuntimeException;I)Lcom/google/android/gms/internal/ads/zzjr;
+    invoke-static {p0, p1}, Lcom/google/android/gms/internal/xxs/zzjr;->a(Ljava/lang/RuntimeException;I)Lcom/google/android/gms/internal/xxs/zzjr;
 
     .line 43
     .line 44

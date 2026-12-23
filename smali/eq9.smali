@@ -4403,7 +4403,7 @@
 
     .line 16
     .line 17
-    const-class v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;
+    const-class v5, Lcom/google/android/xatatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;
 
     .line 18
     .line 19

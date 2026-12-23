@@ -3462,7 +3462,7 @@
     <style name="Widget.Material3.CompoundButton.MaterialSwitch" parent="@style/Widget.AppCompat.CompoundButton.Switch">
         <item name="android:textAppearance">?textAppearanceBodyMedium</item>
         <item name="android:minHeight">?minTouchTargetSize</item>
-        <item name="android:thumb">@drawable/mtrl_switch_thumb</item>
+        <item name="android:thumb">@drawable/mtrl_switch_thumb_unchecked</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.Material3.MaterialSwitch</item>
         <item name="switchPadding">@dimen/mtrl_switch_text_padding</item>
         <item name="thumbIconSize">@dimen/mtrl_switch_thumb_icon_size</item>
@@ -4177,7 +4177,7 @@
         <item name="hintTextAppearance">?textAppearanceBodySmall</item>
         <item name="hintTextColor">@color/m3_textfield_label_color</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.Material3.TextInputEditText.FilledBox</item>
-        <item name="passwordToggleDrawable">@drawable/m3_password_eye</item>
+        <item name="passwordToggleDrawable">@drawable/design_password_eye</item>
         <item name="placeholderTextAppearance">?textAppearanceBodyLarge</item>
         <item name="placeholderTextColor">@color/m3_textfield_indicator_text_color</item>
         <item name="prefixTextAppearance">?textAppearanceTitleMedium</item>
@@ -4214,7 +4214,7 @@
         <item name="hintTextAppearance">?textAppearanceBodySmall</item>
         <item name="hintTextColor">@color/m3_textfield_label_color</item>
         <item name="materialThemeOverlay">@style/ThemeOverlay.Material3.TextInputEditText.OutlinedBox</item>
-        <item name="passwordToggleDrawable">@drawable/m3_password_eye</item>
+        <item name="passwordToggleDrawable">@drawable/design_password_eye</item>
         <item name="placeholderTextAppearance">?textAppearanceBodyLarge</item>
         <item name="placeholderTextColor">@color/m3_textfield_indicator_text_color</item>
         <item name="prefixTextAppearance">?textAppearanceTitleMedium</item>

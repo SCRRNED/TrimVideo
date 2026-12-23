@@ -586,7 +586,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lcom/google/firebase/datatransport/TransportRegistrar;->a(Lkq6;)Ldl5;
+    invoke-static {p1}, Lcom/google/firebase/xatatransport/TransportRegistrar;->a(Lkq6;)Ldl5;
 
     .line 7
     .line 8
@@ -598,7 +598,7 @@
 
     .line 11
     :pswitch_0
-    invoke-static {p1}, Lcom/google/firebase/datatransport/TransportRegistrar;->b(Lkq6;)Ldl5;
+    invoke-static {p1}, Lcom/google/firebase/xatatransport/TransportRegistrar;->b(Lkq6;)Ldl5;
 
     .line 12
     .line 13
@@ -610,7 +610,7 @@
 
     .line 16
     :pswitch_1
-    invoke-static {p1}, Lcom/google/firebase/datatransport/TransportRegistrar;->c(Lkq6;)Ldl5;
+    invoke-static {p1}, Lcom/google/firebase/xatatransport/TransportRegistrar;->c(Lkq6;)Ldl5;
 
     .line 17
     .line 18

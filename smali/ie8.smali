@@ -52,7 +52,7 @@
     move-exception p0
 
     .line 9
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 10
     .line 11
@@ -87,7 +87,7 @@
     move-exception p0
 
     .line 8
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 9
     .line 10

@@ -835,7 +835,7 @@
     :try_start_0
     invoke-virtual {v0, p1}, Lcl8;->o(Landroid/view/MotionEvent;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzgbq; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzgbq; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 10
     .line 11
@@ -847,7 +847,7 @@
     move-exception p1
 
     .line 14
-    iget-short v0, p1, Lcom/google/android/gms/internal/ads/zzgbq;->A:S
+    iget-short v0, p1, Lcom/google/android/gms/internal/xxs/zzgbq;->A:S
 
     .line 15
     .line 16
@@ -1789,7 +1789,7 @@
     .line 40
     array-length v4, v3
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 41
@@ -1834,7 +1834,7 @@
     move-result-object v3
     :try_end_1
     .catch Ljava/lang/NullPointerException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 60
@@ -2310,7 +2310,7 @@
     .line 278
     invoke-virtual {v6, v4, v2, v3}, Lwj8;->b(IJ)V
     :try_end_2
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 279

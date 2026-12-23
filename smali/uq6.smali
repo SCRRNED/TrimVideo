@@ -83,11 +83,11 @@
 
     .line 11
     :cond_0
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzaww;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzaww;
 
     .line 12
     .line 13
-    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzaww;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/gms/internal/xxs/zzaww;-><init>()V
 
     .line 14
     .line 15

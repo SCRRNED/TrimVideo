@@ -734,11 +734,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast v0, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 4
     .line 5
-    iget-object v0, v0, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object v0, v0, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 6
     .line 7
@@ -3614,11 +3614,11 @@
 
     .line 673
     :cond_e
-    new-instance p0, Lcom/google/android/gms/internal/ads/zzgoi;
+    new-instance p0, Lcom/google/android/gms/internal/xxs/zzgoi;
 
     .line 674
     .line 675
-    invoke-direct {p0, v2}, Lcom/google/android/gms/internal/ads/zzgoi;-><init>(I)V
+    invoke-direct {p0, v2}, Lcom/google/android/gms/internal/xxs/zzgoi;-><init>(I)V
 
     .line 676
     .line 677

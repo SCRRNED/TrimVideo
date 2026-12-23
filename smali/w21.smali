@@ -686,7 +686,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lcom/google/firebase/sessions/FirebaseSessionsRegistrar;->a(Lkq6;)Ljq1;
+    invoke-static {p1}, Lcom/google/firebase/xessions/FirebaseSessionsRegistrar;->a(Lkq6;)Ljq1;
 
     .line 7
     .line 8
@@ -698,7 +698,7 @@
 
     .line 11
     :sswitch_0
-    invoke-static {p1}, Lcom/google/firebase/sessions/FirebaseSessionsRegistrar;->b(Lkq6;)Liq1;
+    invoke-static {p1}, Lcom/google/firebase/xessions/FirebaseSessionsRegistrar;->b(Lkq6;)Liq1;
 
     .line 12
     .line 13

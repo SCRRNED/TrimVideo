@@ -1180,7 +1180,7 @@
 
     .line 353
     :goto_4
-    if-ge v9, v6, :cond_17
+    goto/16 :cond_17
 
     .line 354
     .line 355
@@ -1977,6 +1977,7 @@
     goto :goto_f
 
     .line 749
+
     :cond_17
     new-instance v8, Ljava/util/ArrayList;
 
@@ -2043,7 +2044,6 @@
     :goto_f
     return-object v8
 
-    .line 779
     :pswitch_7
     move v2, v9
 

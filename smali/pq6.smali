@@ -56,7 +56,7 @@
     .line 11
     invoke-virtual {p0, p1}, Lri4;->c(Lfr6;)V
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzawz; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzawz; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 12
     .line 13

@@ -1878,7 +1878,7 @@
     .line 49
     .line 50
     .line 51
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzbvb;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzbvb;
 
     .line 52
     .line 53
@@ -4028,7 +4028,7 @@
     move-exception p0
 
     .line 155
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 156
     .line 157

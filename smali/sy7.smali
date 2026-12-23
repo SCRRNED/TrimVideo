@@ -69,11 +69,11 @@
 
     .line 16
     .line 17
-    new-instance p2, Lcom/google/ads/mediation/admob/AdMobAdapter;
+    new-instance p2, Lcom/google/xxs/mediation/admob/AdMobAdapter;
 
     .line 18
     .line 19
-    invoke-direct {p2}, Lcom/google/ads/mediation/admob/AdMobAdapter;-><init>()V
+    invoke-direct {p2}, Lcom/google/xxs/mediation/admob/AdMobAdapter;-><init>()V
 
     .line 20
     .line 21
@@ -115,11 +115,11 @@
 
     .line 38
     .line 39
-    new-instance p2, Lcom/google/android/gms/internal/ads/zzbyy;
+    new-instance p2, Lcom/google/android/gms/internal/xxs/zzbyy;
 
     .line 40
     .line 41
-    invoke-direct {p2}, Lcom/google/android/gms/internal/ads/zzbyy;-><init>()V
+    invoke-direct {p2}, Lcom/google/android/gms/internal/xxs/zzbyy;-><init>()V
 
     .line 42
     .line 43
@@ -392,7 +392,7 @@
     .line 163
     .line 164
     :cond_7
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzfmq;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzfmq;
 
     .line 165
     .line 166

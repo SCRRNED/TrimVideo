@@ -50,7 +50,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzbvb;
+    new-instance v0, Lcom/google/android/gms/internal/xxs/zzbvb;
 
     .line 2
     .line 3
@@ -130,7 +130,7 @@
 
     .line 27
     :cond_0
-    new-instance p1, Lcom/google/android/gms/internal/ads/zzeqs;
+    new-instance p1, Lcom/google/android/gms/internal/xxs/zzeqs;
 
     .line 28
     .line 29
@@ -141,7 +141,7 @@
 
     .line 31
     .line 32
-    invoke-direct {p1, v0, v1}, Lcom/google/android/gms/internal/ads/zzefo;-><init>(ILjava/lang/String;)V
+    invoke-direct {p1, v0, v1}, Lcom/google/android/gms/internal/xxs/zzefo;-><init>(ILjava/lang/String;)V
 
     .line 33
     .line 34

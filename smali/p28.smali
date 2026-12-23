@@ -81,7 +81,7 @@
     .line 6
     .line 7
     .line 8
-    new-instance v0, Lcom/google/android/gms/ads/internal/util/zzaz;
+    new-instance v0, Lcom/google/android/gms/xds/internal/util/zzaz;
 
     .line 9
     .line 10
@@ -93,7 +93,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v0, p1, v1}, Lcom/google/android/gms/ads/internal/util/zzaz;-><init>(ILjava/lang/String;)V
+    invoke-direct {v0, p1, v1}, Lcom/google/android/gms/xds/internal/util/zzaz;-><init>(ILjava/lang/String;)V
 
     .line 15
     .line 16

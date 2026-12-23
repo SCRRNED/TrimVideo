@@ -9,11 +9,11 @@
 # instance fields
 .field public final a:Lrn7;
 
-.field public final synthetic b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+.field public final synthetic b:Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;Lrn7;)V
+.method public constructor <init>(Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;Lrn7;)V
     .locals 0
 
     .line 1
@@ -22,7 +22,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lm0a;->b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    iput-object p1, p0, Lm0a;->b:Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 5
     .line 6
@@ -73,11 +73,11 @@
     move-object p1, v0
 
     .line 13
-    iget-object p0, p0, Lm0a;->b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    iget-object p0, p0, Lm0a;->b:Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;
 
     .line 14
     .line 15
-    iget-object p0, p0, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
+    iget-object p0, p0, Lcom/google/android/gms/xmeasurement/internal/AppMeasurementDynamiteService;->A:Lmg9;
 
     .line 16
     .line 17

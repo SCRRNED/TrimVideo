@@ -2902,11 +2902,11 @@
 
     .line 3
     .line 4
-    check-cast v0, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;
+    check-cast v0, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;->b()Ljava/net/HttpURLConnection;
+    invoke-virtual {v0}, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;->b()Ljava/net/HttpURLConnection;
 
     .line 7
     .line 8
@@ -2921,7 +2921,7 @@
     move-object v2, v0
 
     .line 13
-    check-cast v2, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;
+    check-cast v2, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;
 
     .line 14
     .line 15
@@ -2996,11 +2996,11 @@
 
     .line 47
     .line 48
-    iget-object v0, v0, Lia;->a:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    iget-object v0, v0, Lia;->a:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 49
     .line 50
-    iget-object v0, v0, Lcom/google/android/gms/measurement/api/AppMeasurementSdk;->a:Ln98;
+    iget-object v0, v0, Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;->a:Ln98;
 
     .line 51
     .line 52
@@ -3064,7 +3064,7 @@
 
     .line 78
     .line 79
-    invoke-virtual/range {v2 .. v11}, Lcom/google/firebase/remoteconfig/internal/ConfigFetchHttpClient;->fetch(Ljava/net/HttpURLConnection;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Ljava/util/Map;Ljava/lang/Long;Ljava/util/Date;Ljava/util/Map;)Lym0;
+    invoke-virtual/range {v2 .. v11}, Lcom/google/firebase/xemoteconfig/internal/ConfigFetchHttpClient;->fetch(Ljava/net/HttpURLConnection;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;Ljava/util/Map;Ljava/lang/Long;Ljava/util/Date;Ljava/util/Map;)Lym0;
 
     .line 80
     .line 81
@@ -3098,7 +3098,7 @@
     .line 95
     monitor-enter p2
     :try_end_0
-    .catch Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 96
     :try_start_1
@@ -3187,7 +3187,7 @@
     .line 130
     monitor-enter v2
     :try_end_2
-    .catch Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 131
     :try_start_3
@@ -3261,7 +3261,7 @@
     .line 159
     invoke-virtual {p2, v2, v0}, Lfn0;->d(ILjava/util/Date;)V
     :try_end_4
-    .catch Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException; {:try_start_4 .. :try_end_4} :catch_0
 
     .line 160
     .line 161
@@ -3270,7 +3270,7 @@
 
     .line 163
     :goto_4
-    iget p2, p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;->A:I
+    iget p2, p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;->A:I
 
     .line 164
     .line 165
@@ -3435,7 +3435,7 @@
     move-result-object p0
 
     .line 242
-    iget p2, p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;->A:I
+    iget p2, p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;->A:I
 
     .line 243
     .line 244
@@ -3508,7 +3508,7 @@
 
     .line 276
     :cond_6
-    new-instance p0, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigClientException;
+    new-instance p0, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigClientException;
 
     .line 277
     .line 278
@@ -3538,11 +3538,11 @@
     .line 288
     .line 289
     :goto_5
-    new-instance p2, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;
+    new-instance p2, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;
 
     .line 290
     .line 291
-    iget v0, p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;->A:I
+    iget v0, p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;->A:I
 
     .line 292
     .line 293
@@ -3558,7 +3558,7 @@
     move-result-object p0
 
     .line 299
-    invoke-direct {p2, v0, p0, p1}, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;-><init>(ILjava/lang/String;Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigServerException;)V
+    invoke-direct {p2, v0, p0, p1}, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;-><init>(ILjava/lang/String;Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigServerException;)V
 
     .line 300
     .line 301
@@ -3567,7 +3567,7 @@
 
     .line 303
     :cond_9
-    new-instance p1, Lcom/google/firebase/remoteconfig/FirebaseRemoteConfigFetchThrottledException;
+    new-instance p1, Lcom/google/firebase/xemoteconfig/FirebaseRemoteConfigFetchThrottledException;
 
     .line 304
     .line 305
@@ -4117,14 +4117,14 @@
 
     .line 20
     .line 21
-    iget-object p0, p0, Lia;->a:Lcom/google/android/gms/measurement/api/AppMeasurementSdk;
+    iget-object p0, p0, Lia;->a:Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;
 
     .line 22
     .line 23
     const/4 v1, 0x0
 
     .line 24
-    iget-object p0, p0, Lcom/google/android/gms/measurement/api/AppMeasurementSdk;->a:Ln98;
+    iget-object p0, p0, Lcom/google/android/gms/xmeasurement/api/AppMeasurementSdk;->a:Ln98;
 
     .line 25
     .line 26

@@ -92,7 +92,7 @@
     :try_start_0
     invoke-virtual {v0, p2}, Llf9;->c(I)I
     :try_end_0
-    .catch Lcom/google/android/gms/internal/ads/zzihu; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/android/gms/internal/xxs/zzihu; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 7
     .line 8

@@ -52,7 +52,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-static {p0, p1}, Lcom/google/firebase/remoteconfig/RemoteConfigRegistrar;->a(Lp94;Lkq6;)Lod4;
+    invoke-static {p0, p1}, Lcom/google/firebase/xemoteconfig/RemoteConfigRegistrar;->a(Lp94;Lkq6;)Lod4;
 
     .line 9
     .line 10

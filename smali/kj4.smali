@@ -546,7 +546,7 @@
 
     .line 38
     :cond_0
-    new-instance p0, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationException;
+    new-instance p0, Lcom/google/android/xatatransport/runtime/synchronization/SynchronizationException;
 
     .line 39
     .line 40
@@ -945,7 +945,7 @@
 
     .line 51
     :cond_0
-    new-instance p0, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationException;
+    new-instance p0, Lcom/google/android/xatatransport/runtime/synchronization/SynchronizationException;
 
     .line 52
     .line 53

@@ -56,7 +56,7 @@
     return-void
 .end method
 
-.method public e0(Lcom/google/android/gms/internal/ads/zzau;)V
+.method public e0(Lcom/google/android/gms/internal/xxs/zzau;)V
     .locals 0
 
     .line 1
@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public f0(Lcom/google/android/gms/internal/ads/zzau;)V
+.method public f0(Lcom/google/android/gms/internal/xxs/zzau;)V
     .locals 0
 
     .line 1
