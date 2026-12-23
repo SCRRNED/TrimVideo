@@ -5918,7 +5918,7 @@
     const/4 v5, 0x3
 
     .line 56
-    if-eqz v3, :cond_9
+    goto :cond_9
 
     .line 57
     .line 58

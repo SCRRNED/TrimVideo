@@ -7,8 +7,8 @@ sdkInfo:
   minSdkVersion: 32
   targetSdkVersion: 37
 versionInfo:
-  versionCode: 97
-  versionName: 1.1.72
+  versionCode: 98
+  versionName: 1.1.73
 resourcesInfo:
   packageId: 127
   packageName: com.psoffritti.trim.video
